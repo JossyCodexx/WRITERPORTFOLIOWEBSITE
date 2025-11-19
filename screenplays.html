@@ -10,137 +10,6 @@
   <style>
     /* ===== Navbar ===== */
 
-/*     
-.navbar {
-  display: flex;
-  align-items: center;
-  gap: 16px;
-  padding: 12px 18px;
-  background: #fff;
-  border-bottom: 1px solid rgba(0,0,0,0.06);
-  position: relative;
-  z-index: 1000;
-}
-
-.logo img { height: 48px; }
-
-.menu-toggle {
-  display: none;
-  font-size: 26px;
-  color: #0056b3;
-  cursor: pointer;
-  margin-left: auto;
-  background: none;
-  border: none;
-}
-
-
-.nav-links {
-  display: flex;
-  gap: 18px;
-  margin-left: auto;
-  align-items: center;
-  list-style: disc; 
-  padding-left: 20px; 
-}
-
-.nav-links li {
-  display: list-item; 
-}
-
-.nav-links li a {
-  display: inline-block;
-  padding: 6px 8px;
-  color: #0056b3;
-  font-weight: 500;
-}
-
-
-.dropdown {
-  position: relative;
-  cursor: pointer;
-}
-
-.dropdown > a::after {
-  content: " ▼";
-  font-size: 0.7em;
-}
-
-.dropdown-menu {
-  display: none;
-  position: absolute;
-  top: 100%;
-  left: 0;
-  flex-direction: column;
-  background: #fff;
-  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
-  border-radius: 4px;
-  min-width: 210px;
-  overflow: hidden;
-  list-style: disc; 
-  padding-left: 20px;
-}
-
-.dropdown-menu li a {
-  padding: 10px 14px;
-  border-bottom: 1px solid rgba(0,0,0,0.04);
-  color: #0056b3;
-  display: block;
-}
-
-.dropdown:hover .dropdown-menu {
-  display: flex;
-}
-
-.dropdown-menu li a:hover {
-  background: #f0f0f0;
-}
-
-
-@media (max-width:900px) {
-  .menu-toggle { display: block; }
-
-  .nav-links {
-    display: none;
-    flex-direction: column;
-    position: absolute;
-    top: 100%;
-    left: 0;
-    right: 0;
-    width: 100%;
-    background: #fff;
-    box-shadow: 0 6px 18px rgba(0,0,0,0.08);
-    list-style: disc;
-    padding-left: 30px;
-  }
-
-  .nav-links.show { display: flex; }
-
-  .nav-links li {
-    width: 100%;
-    display: list-item;
-  }
-
-  .nav-links li a {
-    padding: 14px 18px;
-    border-bottom: 1px solid rgba(0,0,0,0.06);
-  }
-
-  .dropdown-menu {
-    display: none;
-    flex-direction: column;
-    background: #f9f9f9;
-    position: static;
-    box-shadow: none;
-    list-style: none;
-    text-decoration: none;
-  }
-
-  .dropdown.open .dropdown-menu {
-    display: flex;
-  }
-} */
-
 
 
 
@@ -176,38 +45,41 @@
 </head>
 <body>
 
+    
+   <!-- ===== NAVBAR ===== -->
+<header class="navbar">
+  <a href="index.html" class="logo">
+    <img src="./images/logo1.png" alt="Lnkspire Logo">
+  </a>
 
+  <!-- Hamburger -->
+  <button class="menu-toggle" id="menu-toggle">&#9776;</button>
 
-  <!-- ===== NAVBAR ===== -->
-  <header class="navbar">
-    <a href="index.html" class="logo">
-      <img src="./images/logo1.png" alt="Lnkspire Logo">
-    </a>
+  <!-- Navigation Links -->
+  <ul class="nav-links" id="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="service.html">Services</a></li>
+    <li><a href="project.html">Projects</a></li>
 
-    <button class="menu-toggle" id="menu-toggle">&#9776;</button>
+    <!-- Resume Dropdown -->
+    <li class="dropdown">
+      <a href="resume.html">Resume ▾</a>
+      <ul class="dropdown-menu">
+        <li><a href="screenplays.html">Screen Play Book</a></li>
+        <li><a href="page-explorer.html">Page Explorer</a></li>
+        <li><a href="others.html">Others</a></li>
+        <li><a href="enquiry.html">Enquiry</a></li>
+        <li><a href="collaborate.html">Collaborate</a></li>
+        <li><a href="View-My-Work.html">View-My-Work</a></li>
+        <li><a href="Join-The-Community.html">Join-The-Community</a></li>
+      </ul>
+    </li>
 
-    <ul class="nav-links" id="nav-links">
-      <li><a href="index.html">Home</a></li>
-      <li><a href="about.html">About</a></li>
-      <li><a href="service.html">Services</a></li>
-      <li><a href="project.html">Projects</a></li>
-
-      <li class="dropdown">
-        <a href="resume.html">Resume</a>
-        <ul class="dropdown-menu">
-          <li><a href="screenplays.html">Screen Play Book</a></li>
-          <li><a href="explorer.html">Page Explorer</a></li>
-          <li><a href="others.html">Others</a></li>
-          <li><a href="enquiry.html">Enquiry</a></li>
-          <li><a href="collaborate.html">Collaborate</a></li>
-        </ul>
-      </li>
-
-      <li><a href="testimony.html">Testimonials</a></li>
-      <li><a href="contact.html">Contact</a></li>
-    </ul>
-  </header>
-
+    <li><a href="testimony.html">Testimonials</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+</header>
 <section class="hero">
   <!-- Slideshow Images -->
   <div class="slideshow">

@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@300;400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <title>Page Explorer – Lnkspire Writer Portfolio</title>
+  <link rel="stylesheet" href="css/page-explorer.css">
+</head>
+
+<body>
+
+      
+   <!-- ===== NAVBAR ===== -->
+<header class="navbar">
+  <a href="index.html" class="logo">
+    <img src="./images/logo1.png" alt="Lnkspire Logo">
+  </a>
+
+  <!-- Hamburger -->
+  <button class="menu-toggle" id="menu-toggle">&#9776;</button>
+
+  <!-- Navigation Links -->
+  <ul class="nav-links" id="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="service.html">Services</a></li>
+    <li><a href="project.html">Projects</a></li>
+
+    <!-- Resume Dropdown -->
+    <li class="dropdown">
+      <a href="resume.html">Resume ▾</a>
+      <ul class="dropdown-menu">
+        <li><a href="screenplays.html">Screen Play Book</a></li>
+        <li><a href="page-explorer.html">Page Explorer</a></li>
+        <li><a href="others.html">Others</a></li>
+        <li><a href="enquiry.html">Enquiry</a></li>
+        <li><a href="collaborate.html">Collaborate</a></li>
+        <li><a href="View-My-Work.html">View-My-Work</a></li>
+        <li><a href="Join-The-Community.html">Join-The-Community</a></li>
+      </ul>
+    </li>
+
+    <li><a href="testimony.html">Testimonials</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+</header>
+
+
+  <!-- HERO -->
+  <section class="page-hero">
+    <h1>Explore My Pages</h1>
+    <p>Dive into a curated collection of my creative writings — screenplays, poems, articles, short stories, and more.</p>
+  </section>
+
+  <!-- SEARCH + FILTERS -->
+  <section class="filter-section">
+    <input type="text" id="searchInput" placeholder="Search writings...">
+
+    <div class="filters">
+      <button class="filter-btn active" data-category="all">All</button>
+      <button class="filter-btn" data-category="poetry">Poetry</button>
+      <button class="filter-btn" data-category="screenplay">Screenplays</button>
+      <button class="filter-btn" data-category="story">Short Stories</button>
+      <button class="filter-btn" data-category="article">Articles</button>
+      <button class="filter-btn" data-category="others">Others</button>
+    </div>
+  </section>
+
+ <!-- CONTENT GRID -->
+<section class="content-grid" id="contentGrid">
+
+  <!-- 1 -->
+  <div class="content-card" data-category="poetry">
+    <h3>Whispers of the Moon</h3>
+    <p>A deep poetic reflection on love, life, and night skies.</p>
+    <a href="read.html" class="read-btn">Read Now</a>
+  </div>
+
+  <!-- 2 -->
+  <div class="content-card" data-category="screenplay">
+    <h3>The Last Ember</h3>
+    <p>A screenplay about destiny, courage, and the spark of hope.</p>
+    <a href="read.html" class="read-btn">Read Now</a>
+  </div>
+
+  <!-- 3 -->
+  <div class="content-card" data-category="story">
+    <h3>The Girl in the Red Scarf</h3>
+    <p>A short story of mystery, emotion, and unexpected turns.</p>
+    <a href="read.html" class="read-btn">Read Now</a>
+  </div>
+
+  <!-- 4 -->
+  <div class="content-card" data-category="article">
+    <h3>The Art of Storytelling</h3>
+    <p>An article exploring techniques to craft unforgettable stories.</p>
+    <a href="read.html" class="read-btn">Read Now</a>
+  </div>
+
+  <!-- 5 -->
+  <div class="content-card" data-category="others">
+    <h3>Creative Notes</h3>
+    <p>A collection of random writing ideas and drafts.</p>
+    <a href="read.html" class="read-btn">Read Now</a>
+  </div>
+
+  <!-- 6 -->
+  <div class="content-card" data-category="poetry">
+    <h3>Broken Stars</h3>
+    <p>A poetic dive into emotions, memories, and healing.</p>
+    <a href="read.html" class="read-btn">Read Now</a>
+  </div>
+
+  <!-- 7 -->
+  <div class="content-card" data-category="screenplay">
+    <h3>Into the Eclipse</h3>
+    <p>A sci-fi screenplay about humanity and the unknown.</p>
+    <a href="read.html" class="read-btn">Read Now</a>
+  </div>
+
+  <!-- 8 -->
+  <div class="content-card" data-category="story">
+    <h3>The Lost Path</h3>
+    <p>A short story filled with suspense, hope, and discovery.</p>
+    <a href="read.html" class="read-btn">Read Now</a>
+  </div>
+
+  <!-- 9 -->
+  <div class="content-card" data-category="article">
+    <h3>Mastering Creative Writing</h3>
+    <p>A guide to becoming a better storyteller every day.</p>
+    <a href="read.html" class="read-btn">Read Now</a>
+  </div>
+
+  <!-- 10 -->
+  <div class="content-card" data-category="others">
+    <h3>Writer’s Scrapbook</h3>
+    <p>Ideas, inspirations, dialogue samples, and more.</p>
+    <a href="read.html" class="read-btn">Read Now</a>
+  </div>
+
+</section>
+
+
+
+
+  <!-- SCRIPT -->
+  <script>
+    // Toggle Menu
+    const menuToggle = document.getElementById("menu-toggle");
+    const navLinks = document.getElementById("nav-links");
+
+    menuToggle.addEventListener("click", () => {
+      navLinks.classList.toggle("active");
+    });
+
+    // Filter System
+    const filterBtns = document.querySelectorAll(".filter-btn");
+    const cards = document.querySelectorAll(".content-card");
+
+    filterBtns.forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelector(".filter-btn.active").classList.remove("active");
+        btn.classList.add("active");
+
+        const category = btn.getAttribute("data-category");
+
+        cards.forEach(card => {
+          card.style.display =
+            category === "all" || card.getAttribute("data-category") === category
+              ? "block"
+              : "none";
+        });
+      });
+    });
+
+    // Search System
+    document.getElementById("searchInput").addEventListener("input", function () {
+      const value = this.value.toLowerCase();
+
+      cards.forEach(card => {
+        const text = card.querySelector("h3").textContent.toLowerCase();
+        card.style.display = text.includes(value) ? "block" : "none";
+      });
+    });
+  </script>
+
+
+
+
+
+<!-- Footer Section -->
+<footer class="footer">
+  <div class="footer-container">
+    <!-- Brand Info -->
+    <div class="footer-col">
+      <h2 class="footer-logo">Lnks<span>pire</span></h2>
+      <p>Professional writer delivering stories, articles, and content that inspire and engage readers worldwide.</p>
+      <div class="social-icons">
+        <a href="https://youtube.com" target="_blank" rel="noopener noreferrer"><i class="fab fa-youtube"></i></a>
+      <a href="https://www.facebook.com/" target="_blank"><i class="fab fa-facebook"></i></a>
+      <a href="https://www.instagram.com/" target="_blank"><i class="fab fa-instagram"></i></a>
+      <a href="https://www.tiktok.com/" target="_blank"><i class="fab fa-tiktok"></i></a>
+      <a href="https://wa.me/+2348034141117" target="_blank"><i class="fab fa-whatsapp"></i></a>
+      </div>
+    </div>
+
+    <!-- Quick Links -->
+    <div class="footer-col">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="service.html">Services</a></li>
+        <li><a href="project.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- Services -->
+    <div class="footer-col">
+      <h3>Services</h3>
+      <ul>
+         <li><a href="#">Content Writing</a></li>
+        <li><a href="#">Copywriting</a></li>
+        <li><a href="#">Editing & Proofreading</a></li>
+        <li><a href="#">SEO Articles</a></li>
+        <li><a href="#">Storytelling</a></li>
+      </ul>
+    </div>
+
+    <!-- Contact Info -->
+    <div class="footer-col">
+      <h3>Contact Me</h3>
+      <p><i class="fas fa-map-marker-alt"></i> Lagos, Nigeria</p>
+      <p><i class="fas fa-phone-alt"></i> +234 901 234 5678</p>
+      <p><i class="fas fa-envelope"></i> Lnkspire@example.com</p>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2025Lnkspireghts Reserved.</p>
+  </div>
+</footer>
+
+
+<script src="./Js/explorer.js"></script>
+</body>
+</html>

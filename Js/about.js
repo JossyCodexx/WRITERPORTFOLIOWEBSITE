@@ -1,21 +1,50 @@
-// HERO BACKGROUND IMAGE ANIMATION
-let currentIndex = 0;
-const heroImages = document.querySelectorAll('.hero-images img');
+document.addEventListener('DOMContentLoaded', function () {
+  const menuToggle = document.getElementById('menu-toggle');
+  const navLinks = document.getElementById('nav-links'); // your ul id
+  const dropdowns = document.querySelectorAll('.dropdown');
 
-if (heroImages.length > 0) {
-  setInterval(() => {
-    heroImages[currentIndex].classList.remove('active');
-    currentIndex = (currentIndex + 1) % heroImages.length;
-    heroImages[currentIndex].classList.add('active');
-  }, 4000); // Change every 4 seconds
-}
+  // Toggle mobile menu
+  menuToggle && menuToggle.addEventListener('click', function (e) {
+    e.stopPropagation();
+    navLinks.classList.toggle('active');
+    // close any open dropdowns
+    dropdowns.forEach(d => d.classList.remove('open'));
+  });
 
-// NAV TOGGLE
-const navToggle = document.getElementById('nav-toggle');
-const nav = document.getElementById('nav');
+  // Prevent clicks inside menu from closing it
+  navLinks && navLinks.addEventListener('click', function (e) {
+    e.stopPropagation();
+  });
 
-navToggle.addEventListener('click', () => {
-  nav.classList.toggle('open');
+  // Click outside closes menu
+  document.addEventListener('click', function () {
+    navLinks.classList.remove('active');
+    dropdowns.forEach(d => d.classList.remove('open'));
+  });
+
+  // Mobile: toggle dropdowns on click
+  dropdowns.forEach(drop => {
+    const trigger = drop.querySelector('a');
+    trigger.addEventListener('click', function (e) {
+      // only run mobile behavior if menu is visible (mobile)
+      if (window.matchMedia('(max-width: 768px)').matches) {
+        e.preventDefault();
+        e.stopPropagation();
+        // close other dropdowns
+        dropdowns.forEach(d => d !== drop && d.classList.remove('open'));
+        drop.classList.toggle('open');
+      }
+      // on desktop, allow normal anchor/hover behavior
+    });
+  });
+
+  // Optional: handle window resize to remove mobile classes when switching to desktop
+  window.addEventListener('resize', function () {
+    if (window.matchMedia('(min-width: 769px)').matches) {
+      navLinks.classList.remove('active');
+      dropdowns.forEach(d => d.classList.remove('open'));
+    }
+  });
 });
 
 
