@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@300;400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <title>Article: Climate Action Now</title>
+  <link rel="stylesheet" href="./css/sample-4.css">
+  <style>
+   
+
+    /* === Image Animation Section === */
+    .image-slider {
+      position: relative;
+      max-width: 100%;
+      height: 400px;
+      overflow: hidden;
+    }
+
+    .image-slider img {
+      width: 100%;
+      height: 400px;
+      object-fit: cover;
+      position: absolute;
+      top: 0;
+      left: 0;
+      opacity: 0;
+      transition: opacity 1.5s ease-in-out;
+    }
+
+    .image-slider img.active {
+      opacity: 1;
+    }
+
+    /* === Main Content === */
+    main {
+      max-width: 900px;
+      margin: 40px auto;
+      background: #fff;
+      padding: 40px;
+      border-radius: 12px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+    }
+
+    main h2 {
+      font-size: 24px;
+      margin-top: 0;
+      color: #228b22;
+    }
+
+    p {
+      margin-bottom: 20px;
+      text-align: justify;
+    }
+
+    /* === Button === */
+    .back-btn {
+      display: inline-block;
+      margin-top: 25px;
+      background: #228b22;
+      color: #fff;
+      padding: 12px 25px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: 500;
+      transition: background 0.3s;
+    }
+
+    .back-btn:hover {
+      background: #176b17;
+    }
+  </style>
+</head>
+<body>
+
+
+     
+  
+    
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar">
+    <a href="index.html" class="logo">
+      <img src="./images/logo1.png" alt="Lnkspire Logo">
+    </a>
+
+    <button class="menu-toggle" id="menu-toggle">&#9776;</button>
+
+    <ul class="nav-links" id="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="service.html">Services</a></li>
+      <li><a href="project.html">Projects</a></li>
+
+      <!-- Resume Dropdown -->
+      <li class="dropdown">
+        <a href="#">Resume</a>
+        <ul class="dropdown-menu">
+          <li><a href="screenplays.html">Screen Play Book</a></li>
+          <li><a href="page-explorer.html">Page Explorer</a></li>
+          <li><a href="others.html">Others</a></li>
+          <li><a href="enquiry.html">Enquiry</a></li>
+          <li><a href="collaborate.html">Collaborate</a></li>
+           <li><a href="View-My-Work.html">View-My-Work</a></li>
+          <li><a href="Join-The-Community.html">Join-The-Community</a></li>
+        </ul>
+      </li>
+
+      <li><a href="testimony.html">Testimonials</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </header>
+
+
+  <!-- Image Animation Section -->
+  <section class="image-slider">
+    <img src="images/climate1.jpg" alt="Community Action" class="active">
+    <img src="images/climate2.jpg" alt="Solar Energy Project">
+    <img src="images/climate3.jpg" alt="Urban Garden">
+  </section>
+
+  <main>
+    <h2>Introduction</h2>
+    <p>
+      Across the globe, communities are stepping up to fight climate change with creativity and determination. 
+      “Climate Action Now” explores how local innovation, collaboration, and small-scale initiatives are 
+      creating big impacts in the race to protect our planet.
+    </p>
+
+    <h2>Community Gardens and Green Spaces</h2>
+    <p>
+      In cities once dominated by concrete, residents are reclaiming unused lots and turning them into vibrant 
+      community gardens. These green spaces not only improve air quality but also build stronger social ties 
+      and promote local food security.
+    </p>
+
+    <h2>Renewable Energy from the Ground Up</h2>
+    <p>
+      From solar-powered schools to wind cooperatives, grassroots energy projects are empowering 
+      communities to reduce dependence on fossil fuels. In rural regions, such efforts provide 
+      affordable electricity while creating new opportunities for local employment.
+    </p>
+
+    <h2>Waste Reduction and Recycling Movements</h2>
+    <p>
+      Citizens are rethinking consumption habits — embracing repair cafés, upcycling workshops, 
+      and zero-waste markets. In many neighborhoods, young activists lead recycling drives that 
+      turn waste management into a shared mission rather than a government duty.
+    </p>
+
+    <h2>Protecting Water and Biodiversity</h2>
+    <p>
+      From mangrove restoration in coastal towns to river clean-up projects led by students, 
+      local actions are safeguarding fragile ecosystems. These community-led efforts remind us 
+      that protecting the environment starts right where we live.
+    </p>
+
+    <h2>Conclusion</h2>
+    <p>
+      The fight against climate change is no longer the responsibility of a few — it’s a shared 
+      commitment. By supporting local sustainability efforts and amplifying community voices, 
+      we can collectively create a future where both people and the planet thrive.
+    </p>
+
+    <a href="index.html" class="back-btn">← Back to Home</a>
+  </main>
+
+  <!-- Slider Animation Script -->
+  <script>
+    const slides = document.querySelectorAll('.image-slider img');
+    let current = 0;
+
+    setInterval(() => {
+      slides[current].classList.remove('active');
+      current = (current + 1) % slides.length;
+      slides[current].classList.add('active');
+    }, 4000);
+  </script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- Footer Section -->
+<footer class="footer">
+  <div class="footer-container">
+    <!-- Brand Info -->
+    <div class="footer-col">
+      <h2 class="footer-logo">Lnks<span>pire</span></h2>
+      <p>Professional writer delivering stories, articles, and content that inspire and engage readers worldwide.</p>
+      <div class="social-icons">
+        <a href="https://youtube.com" target="_blank" rel="noopener noreferrer"><i class="fab fa-youtube"></i></a>
+      <a href="https://www.facebook.com/" target="_blank"><i class="fab fa-facebook"></i></a>
+      <a href="https://www.instagram.com/" target="_blank"><i class="fab fa-instagram"></i></a>
+      <a href="https://www.tiktok.com/" target="_blank"><i class="fab fa-tiktok"></i></a>
+      <a href="https://wa.me/+2348034141117" target="_blank"><i class="fab fa-whatsapp"></i></a>
+      </div>
+    </div>
+
+    <!-- Quick Links -->
+    <div class="footer-col">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="service.html">Services</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- Services -->
+    <div class="footer-col">
+      <h3>Services</h3>
+      <ul>
+        <li><a href="#">Content Writing</a></li>
+        <li><a href="#">Copywriting</a></li>
+        <li><a href="#">Editing & Proofreading</a></li>
+        <li><a href="#">SEO Articles</a></li>
+        <li><a href="#">Storytelling</a></li>
+      </ul>
+    </div>
+
+    <!-- Contact Info -->
+    <div class="footer-col">
+      <h3>Contact Me</h3>
+      <p><i class="fas fa-map-marker-alt"></i> Lagos, Nigeria</p>
+      <p><i class="fas fa-phone-alt"></i> +234 901 234 5678</p>
+      <p><i class="fas fa-envelope"></i> Lnkspire@example.com</p>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p class="ppp">&copy; 2025Lnkspireghts Reserved.</p>
+  </div>
+</footer>
+
+ <script src="./Js/sample-4.js"></script>
+</body>
+</html>

@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@300;400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <title>Others | Lnkspire Creative</title>
+  <link rel="stylesheet" href="./css/others.css" />
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: #fafafa;
+      margin: 0;
+      padding: 0;
+      color: #333;
+    }
+
+    .others-section {
+      max-width: 1200px;
+      margin: 60px auto;
+      padding: 0 20px;
+      text-align: center;
+    }
+
+    .others-section h2 {
+      font-size: 2rem;
+      color: #4a148c;
+      margin-bottom: 30px;
+    }
+
+    .others-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 24px;
+    }
+
+    .others-card {
+      background: #fff;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .others-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    }
+
+    .others-card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .others-card .content {
+      padding: 18px;
+    }
+
+    .others-card h3 {
+      color: #4a148c;
+      margin-bottom: 8px;
+      font-size: 1.2rem;
+    }
+
+    .others-card p {
+      color: #555;
+      font-size: 0.95rem;
+      margin-bottom: 12px;
+    }
+
+    .others-card a {
+      text-decoration: none;
+      color: #fff;
+      background: #4a148c;
+      padding: 8px 14px;
+      border-radius: 6px;
+      display: inline-block;
+      font-size: 0.9rem;
+      transition: background 0.3s ease;
+    }
+
+    .others-card a:hover {
+      background: #300b60;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px 0;
+      margin-top: 60px;
+      border-top: 1px solid #eee;
+      color: #777;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+
+
+
+    
+    
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar">
+    <a href="index.html" class="logo">
+      <img src="./images/logo1.png" alt="Lnkspire Logo">
+    </a>
+
+    <button class="menu-toggle" id="menu-toggle">&#9776;</button>
+
+    <ul class="nav-links" id="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="service.html">Services</a></li>
+      <li><a href="project.html">Projects</a></li>
+
+      <!-- Resume Dropdown -->
+      <li class="dropdown">
+        <a href="#">Resume</a>
+        <ul class="dropdown-menu">
+          <li><a href="screenplays.html">Screen Play Book</a></li>
+          <li><a href="explorer.html">Page Explorer</a></li>
+          <li><a href="others.html">Others</a></li>
+          <li><a href="enquiry.html">Enquiry</a></li>
+          <li><a href="collaborate.html">Collaborate</a></li>
+           <li><a href="View-My-Work.html">View-My-Work</a></li>
+          <li><a href="Join-The-Community.html">Join-The-Community</a></li>
+        </ul>
+      </li>
+
+      <li><a href="testimony.html">Testimonials</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </header>
+
+
+  
+
+
+
+
+
+
+
+
+
+    <section class="hero">
+  <!-- Slideshow Images -->
+  <div class="slideshow">
+    <img src="./images/inspire-hero1.jpg" alt="Inspiration scene 1">
+    <img src="./images/inspire-hero2.jpg" alt="Inspiration scene 2">
+    <img src="./images/inspire-hero3.jpg" alt="Inspiration scene 3">
+  </div>
+
+  <!-- Hero Overlay -->
+  <div class="hero-overlay"></div>
+
+  <!-- Hero Content -->
+  <div class="hero-content">
+    <h1>Step Into <span class="accent">Creative Horizons</span></h1>
+    <p class="tagline">Where imagination meets storytelling</p>
+    <p class="description">
+      Unlock your creative potential with stories, insights, and reflections crafted to inspire dreamers, writers, and visionaries alike.
+    </p>
+    <div class="hero-buttons">
+      <a href="explorer.html" class="btn primary">Explore-Stories</a>
+      <a href="Join-The-Community.html" class="btn outline">Join-The-Community</a>
+    </div>
+  </div>
+</section>
+
+<style>
+/* ===== HERO SECTION ===== */
+.hero {
+  position: relative;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  overflow: hidden;
+  text-align: center;
+  padding: 0 20px;
+}
+
+.hero-overlay {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 1;
+}
+
+/* Slideshow */
+.slideshow {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  z-index: -1;
+  overflow: hidden;
+}
+
+.slideshow img {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  transition: opacity 2s ease-in-out;
+}
+
+.slideshow img.active {
+  opacity: 1;
+}
+
+/* Hero Content */
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 800px;
+}
+.hero-content h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+}
+.hero-content .accent {
+  color: #ffcc33;
+}
+.hero-content .tagline {
+  font-size: 1.2rem;
+  margin-bottom: 15px;
+  font-weight: 500;
+}
+.hero-content .description {
+  font-size: 1rem;
+  margin-bottom: 20px;
+  color: #f0f0f0;
+}
+.hero-buttons .btn {
+  display: inline-block;
+  padding: 12px 24px;
+  margin: 5px;
+  border-radius: 6px;
+  font-weight: 500;
+  text-decoration: none;
+  transition: all 0.3s;
+}
+.btn.primary {
+  background-color: #0077cc;
+  color: #fff;
+}
+.btn.primary:hover {
+  background-color: #005fa3;
+}
+.btn.outline {
+  background: transparent;
+  border: 2px solid #fff;
+  color: #fff;
+}
+.btn.outline:hover {
+  background-color: #fff;
+  color: #0077cc;
+}
+</style>
+
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+  const slides = document.querySelectorAll(".slideshow img");
+  let current = 0;
+  const totalSlides = slides.length;
+  const interval = 5000; // 5 seconds per slide
+
+  function showSlide(index) {
+    slides.forEach((slide, i) => {
+      slide.classList.toggle("active", i === index);
+    });
+  }
+
+  showSlide(current); // Show first image
+
+  setInterval(() => {
+    current = (current + 1) % totalSlides;
+    showSlide(current);
+  }, interval);
+});
+</script>
+
+
+  <section class="others-section">
+    <h2>Discover More Inspirations</h2>
+
+    <div class="others-grid">
+      <div class="others-card">
+        <img src="./images/other1.jpg" alt="Poem 1">
+        <div class="content">
+          <h3>Glass Hearts</h3>
+          <p>A short poem reflecting on fragility, love, and the courage to be seen.</p>
+          <a href="read-more.html?id=11">Read More</a>
+        </div>
+      </div>
+
+      <div class="others-card">
+        <img src="./images/other2.jpg" alt="Poem 2">
+        <div class="content">
+          <h3>Paper Wings</h3>
+          <p>An ode to fleeting dreams that soar before fading into twilight skies.</p>
+          <a href="read-more.html?id=12">Read More</a>
+        </div>
+      </div>
+
+      <div class="others-card">
+        <img src="./images/other3.jpg" alt="Concept 3">
+        <div class="content">
+          <h3>Silent Hour</h3>
+          <p>A quiet reflection on the beauty of stillness between moments.</p>
+          <a href="read-more.html?id=13">Read More</a>
+        </div>
+      </div>
+
+      <div class="others-card">
+        <img src="./images/other4.jpg" alt="Concept 4">
+        <div class="content">
+          <h3>Echo Garden</h3>
+          <p>Every whisper leaves a bloom. Every memory plants a seed of light.</p>
+          <a href="read-more.html?id=14">Read More</a>
+        </div>
+      </div>
+
+      <div class="others-card">
+        <img src="./images/other5.jpg" alt="Concept 5">
+        <div class="content">
+          <h3>Moonlit Solace</h3>
+          <p>A prose piece where the moon listens, and the soul speaks in silence.</p>
+          <a href="read-more.html?id=15">Read More</a>
+        </div>
+      </div>
+
+      <div class="others-card">
+        <img src="./images/other6.jpg" alt="Concept 6">
+        <div class="content">
+          <h3>Veil of Mist</h3>
+          <p>A story about walking through uncertainty — finding light within fog.</p>
+          <a href="read-more.html?id=16">Read More</a>
+        </div>
+      </div>
+
+      <div class="others-card">
+        <img src="./images/other7.jpg" alt="Concept 7">
+        <div class="content">
+          <h3>Rust & Petals</h3>
+          <p>Love blooms even in decay — a poetic contrast between beauty and loss.</p>
+          <a href="read-more.html?id=17">Read More</a>
+        </div>
+      </div>
+
+      <div class="others-card">
+        <img src="./images/other8.jpg" alt="Concept 8">
+        <div class="content">
+          <h3>Canvas Rain</h3>
+          <p>Raindrops paint the soul — a visual metaphor for emotional rebirth.</p>
+          <a href="read-more.html?id=18">Read More</a>
+        </div>
+      </div>
+
+      <div class="others-card">
+        <img src="./images/other9.jpg" alt="Concept 9">
+        <div class="content">
+          <h3>Twilight Veins</h3>
+          <p>Between dusk and dawn, the world breathes in hues of quiet healing.</p>
+          <a href="read-more.html?id=19">Read More</a>
+        </div>
+      </div>
+
+      <div class="others-card">
+        <img src="./images/other10.jpg" alt="Concept 10">
+        <div class="content">
+          <h3>Celestial Whispers</h3>
+          <p>A lyrical short where the stars speak in verses only dreamers can hear.</p>
+          <a href="read-more.html?id=20">Read More</a>
+        </div>
+      </div>
+    </div>
+
+    <div style="text-align:center; margin-top:40px;">
+      <a href="index.html" style="background:#4a148c; color:#fff; padding:10px 18px; border-radius:6px; text-decoration:none;">← Back to Home</a>
+    </div>
+  </section>
+
+
+<!-- Footer Section -->
+<footer class="footer">
+  <div class="footer-container">
+    <!-- Brand Info -->
+    <div class="footer-col">
+      <h2 class="footer-logo">Lnks<span>pire</span></h2>
+      <p>Professional writer delivering stories, articles, and content that inspire and engage readers worldwide.</p>
+      <div class="social-icons">
+        <a href="https://youtube.com" target="_blank" rel="noopener noreferrer"><i class="fab fa-youtube"></i></a>
+      <a href="https://www.facebook.com/" target="_blank"><i class="fab fa-facebook"></i></a>
+      <a href="https://www.instagram.com/" target="_blank"><i class="fab fa-instagram"></i></a>
+      <a href="https://www.tiktok.com/" target="_blank"><i class="fab fa-tiktok"></i></a>
+      <a href="https://wa.me/+2348034141117" target="_blank"><i class="fab fa-whatsapp"></i></a>
+      </div>
+    </div>
+
+    <!-- Quick Links -->
+    <div class="footer-col">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="service.html">Services</a></li>
+        <li><a href="project.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- Services -->
+    <div class="footer-col">
+      <h3>Services</h3>
+      <ul>
+         <li><a href="#">Content Writing</a></li>
+        <li><a href="#">Copywriting</a></li>
+        <li><a href="#">Editing & Proofreading</a></li>
+        <li><a href="#">SEO Articles</a></li>
+        <li><a href="#">Storytelling</a></li>
+      </ul>
+    </div>
+
+    <!-- Contact Info -->
+    <div class="footer-col">
+      <h3>Contact Me</h3>
+      <p><i class="fas fa-map-marker-alt"></i> Lagos, Nigeria</p>
+      <p><i class="fas fa-phone-alt"></i> +234 901 234 5678</p>
+      <p><i class="fas fa-envelope"></i> Lnkspire@example.com</p>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2025Lnkspireghts Reserved.</p>
+  </div>
+</footer>
+
+ <script src="./Js/others.js"></script>
+</body>
+</html>
+```
+

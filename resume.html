@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Resume | Writer Portfolio</title>
+  <link rel="stylesheet" href="./css/resume.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    /* ===== HERO SECTION ===== */
+    .hero {
+      position: relative;
+      width: 100%;
+      height: 100vh;
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      overflow: hidden;
+      font-family: "Poppins", sans-serif;
+    }
+
+    /* ===== HERO SLIDESHOW ANIMATION ===== */
+    .slideshow {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: -1;
+      overflow: hidden;
+    }
+
+    .slideshow img {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100vw;
+      height: 100vh;
+      object-fit: cover;
+      opacity: 0;
+      animation: slideShow 15s infinite;
+    }
+
+    .slideshow img:nth-child(1) { animation-delay: 0s; }
+    .slideshow img:nth-child(2) { animation-delay: 5s; }
+    .slideshow img:nth-child(3) { animation-delay: 10s; }
+
+    @keyframes slideShow {
+      0% { opacity: 0; }
+      10% { opacity: 1; }
+      30% { opacity: 1; }
+      40% { opacity: 0; }
+      100% { opacity: 0; }
+    }
+
+    /* ===== HERO CONTENT ===== */
+    .hero-content {
+      z-index: 1;
+      background: rgba(0, 0, 0, 0.6);
+      padding: 40px;
+      border-radius: 15px;
+      max-width: 700px;
+      animation: fadeInUp 1.5s ease;
+    }
+
+    .hero-content h1 {
+      font-size: 3rem;
+      margin-bottom: 15px;
+    }
+
+    .hero-content .accent {
+      color: #ff9800;
+    }
+
+    .hero-content .tagline {
+      font-size: 1.3rem;
+      margin-bottom: 10px;
+      color: #ffebcd;
+    }
+
+    .hero-content .description {
+      font-size: 1rem;
+      line-height: 1.6;
+      margin-bottom: 25px;
+    }
+
+    .hero-buttons .btn {
+      padding: 10px 20px;
+      border-radius: 5px;
+      margin: 5px;
+      font-weight: 500;
+      text-decoration: none;
+      transition: 0.3s ease;
+      display: inline-block;
+    }
+
+    .btn.primary {
+      background: #ff9800;
+      color: #fff;
+    }
+
+    .btn.primary:hover {
+      background: #ffa733;
+    }
+
+    .btn.outline {
+      border: 2px solid #ff9800;
+      color: #ff9800;
+      background: transparent;
+    }
+
+    .btn.outline:hover {
+      background: #ff9800;
+      color: #fff;
+    }
+
+    @keyframes fadeInUp {
+      0% { opacity: 0; transform: translateY(20px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+
+    /* ===== RESUME SECTION ===== */
+    section.resume-section {
+      padding: 80px 20px;
+      background: #f8f9fa;
+      font-family: "Poppins", sans-serif;
+    }
+
+    .resume-container {
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 50px;
+      font-size: 2.2rem;
+      color: #333;
+      position: relative;
+    }
+
+    .section-title::after {
+      content: "";
+      width: 80px;
+      height: 3px;
+      background: #ff9800;
+      display: block;
+      margin: 10px auto 0;
+    }
+
+    .resume-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+    }
+
+    .resume-card {
+      background: #fff;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+      transition: 0.3s ease;
+    }
+
+    .resume-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .resume-card h3 {
+      color: #ff9800;
+      margin-bottom: 10px;
+    }
+
+    .resume-card p {
+      color: #555;
+      line-height: 1.6;
+      font-size: 0.95rem;
+    }
+
+    /* Download Button */
+    .download-resume {
+      text-align: center;
+      margin-top: 60px;
+    }
+
+    .download-resume a {
+      background: #ff9800;
+      color: #fff;
+      padding: 12px 25px;
+      border-radius: 5px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: 0.3s ease;
+    }
+
+    .download-resume a:hover {
+      background: #ffa733;
+    }
+
+    footer {
+      background: #111;
+      color: #ccc;
+      padding: 20px 10px;
+      text-align: center;
+      margin-top: 60px;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  
+    
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar">
+    <a href="index.html" class="logo">
+      <img src="./images/logo1.png" alt="Lnkspire Logo">
+    </a>
+
+    <button class="menu-toggle" id="menu-toggle">&#9776;</button>
+
+    <ul class="nav-links" id="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="service.html">Services</a></li>
+      <li><a href="project.html">Projects</a></li>
+
+      <!-- Resume Dropdown -->
+      <li class="dropdown">
+        <a href="#">Resume</a>
+        <ul class="dropdown-menu">
+          <li><a href="screenplays.html">Screen Play Book</a></li>
+          <li><a href="page-explorer.html">Page Explorer</a></li>
+          <li><a href="others.html">Others</a></li>
+          <li><a href="enquiry.html">Enquiry</a></li>
+          <li><a href="collaborate.html">Collaborate</a></li>
+           <li><a href="View-My-Work.html">View-My-Work</a></li>
+          <li><a href="Join-The-Community.html">Join-The-Community</a></li>
+        </ul>
+      </li>
+
+      <li><a href="testimony.html">Testimonials</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </header>
+
+
+
+  <!-- HERO SECTION -->
+  <section id="resume-hero" class="hero">
+    <div class="slideshow">
+      <img src="./images/resume1.jpg" alt="Writing Workspace">
+      <img src="./images/resume2.jpg" alt="Professional Writer">
+      <img src="./images/resume3.jpg" alt="Desk Inspiration">
+    </div>
+
+    <div class="hero-content">
+      <h1>My <span class="accent">Resume</span></h1>
+      <p class="tagline">Experience. Skill. Creativity.</p>
+      <p class="description">
+        A passionate storyteller and professional writer with a proven track record  
+        of crafting meaningful content that inspires and connects. Explore my skills,  
+        education, and experience below.
+      </p>
+      <div class="hero-buttons">
+        <a href="#resume" class="btn primary">View My Resume</a>
+        <a href="hire-Me.html" class="btn outline">Hire Me</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESUME SECTION -->
+  <section id="resume" class="resume-section">
+    <div class="resume-container">
+      <h2 class="section-title">Professional Summary</h2>
+
+      <div class="resume-grid">
+        <div class="resume-card">
+          <h3>Profile</h3>
+          <p>Creative writer with 5+ years of experience in digital content creation, storytelling, and brand development. Passionate about delivering engaging narratives that resonate with audiences.</p>
+        </div>
+
+        <div class="resume-card">
+          <h3>Skills</h3>
+          <p>Content Writing, SEO Copywriting, Editing, Storytelling, Social Media Strategy, Brand Voice Development, Research Writing, and Creative Direction.</p>
+        </div>
+
+        <div class="resume-card">
+          <h3>Experience</h3>
+          <p><strong>Senior Content Writer</strong> – InkFlow Media (2021–Present)<br>Lead copywriter responsible for producing high-quality blogs, articles, and brand content across industries.</p>
+        </div>
+
+        <div class="resume-card">
+          <h3>Previous Roles</h3>
+          <p><strong>Freelance Writer</strong> – Self-Employed (2018–2021)<br>Worked with international clients on brand storytelling, product descriptions, and website copy.</p>
+        </div>
+
+        <div class="resume-card">
+          <h3>Education</h3>
+          <p><strong>B.A. in English Literature</strong><br>University of Lagos, Nigeria – Graduated with Honors (2018)</p>
+        </div>
+
+        <div class="resume-card">
+          <h3>Certifications</h3>
+          <p>• SEO & Digital Marketing (Google Certified)<br>• Creative Writing (Coursera)<br>• Copywriting Essentials (HubSpot Academy)</p>
+        </div>
+
+        <div class="resume-card">
+          <h3>Achievements</h3>
+          <p>• Published over 150 articles online<br>• Contributed to 5 brand rebranding projects<br>• Recognized for “Best Storytelling Article 2022”</p>
+        </div>
+
+        <div class="resume-card">
+          <h3>Languages</h3>
+          <p>English (Fluent), French (Intermediate), Yoruba (Native)</p>
+        </div>
+
+        <div class="resume-card">
+          <h3>Interests</h3>
+          <p>Poetry, Reading, Photography, and exploring cultural stories through travel and creative writing.</p>
+        </div>
+
+        <div class="resume-card">
+          <h3>References</h3>
+          <p>Available upon request. Previous clients and collaborators can provide detailed feedback on professionalism and quality.</p>
+        </div>
+      </div>
+
+      <div class="download-resume">
+        <a href="./assets/JossyCodexx_Resume.pdf" download>Download Resume PDF</a>
+      </div>
+    </div>
+  </section>
+
+
+
+
+
+
+
+  
+
+
+<!-- Footer Section -->
+<footer class="footer">
+  <div class="footer-container">
+    <!-- Brand Info -->
+    <div class="footer-col">
+      <h2 class="footer-logo">Lnk<span>spire</span></h2>
+      <p>Professional writer delivering stories, articles, and content that inspire and engage readers worldwide.</p>
+      <div class="social-icons">
+       <a href="https://youtube.com" target="_blank" rel="noopener noreferrer"><i class="fab fa-youtube"></i></a>
+      <a href="https://www.facebook.com/share/16Hv3R6sgG/" target="_blank"><i class="fab fa-facebook"></i></a>
+      <a href="https://www.instagram.com/pascalgoodsnr" target="_blank"><i class="fab fa-instagram"></i></a>
+      <a href="https://www.tiktok.com/@paschalgoodsnr?_t=ZS-8zrbGdQ5zXA&_r=1" target="_blank"><i class="fab fa-tiktok"></i></a>
+      <a href="https://wa.me/+2347061278308" target="_blank"><i class="fab fa-whatsapp"></i></a>
+      </div>
+    </div>
+
+    <!-- Quick Links -->
+    <div class="footer-col">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- Services -->
+    <div class="footer-col">
+      <h3>Services</h3>
+      <ul>
+        <li><a href="#">Content Writing</a></li>
+        <li><a href="#">Copywriting</a></li>
+        <li><a href="#">Editing & Proofreading</a></li>
+        <li><a href="#">SEO Articles</a></li>
+        <li><a href="#">Storytelling</a></li>
+      </ul>
+    </div>
+
+    <!-- Contact Info -->
+    <div class="footer-col">
+      <h3>Contact Me</h3>
+      <p><i class="fas fa-map-marker-alt"></i> Lagos, Nigeria</p>
+      <p><i class="fas fa-phone-alt"></i> +234 901 234 5678</p>
+      <p><i class="fas fa-envelope"></i> kingmelody@example.com</p>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2025Lnkspireghts Reserved.</p>
+  </div>
+</footer>
+
+ <script src="./Js/resume.js"></script>
+
+</body>
+</html>

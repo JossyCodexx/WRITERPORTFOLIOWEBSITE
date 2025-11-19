@@ -1,0 +1,154 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Read More | Lnkspire Creative</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      color: #333;
+      margin: 0;
+      padding: 0;
+      background-color: #fff;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #4a148c;
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 1.8rem;
+      letter-spacing: 1px;
+    }
+
+    .read-section {
+      max-width: 900px;
+      margin: 50px auto;
+      padding: 0 20px;
+    }
+
+    .read-section img {
+      width: 100%;
+      height: 420px;
+      object-fit: cover;
+      border-radius: 8px;
+      margin-bottom: 25px;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+    }
+
+    .read-section h2 {
+      color: #4a148c;
+      margin-bottom: 10px;
+      font-size: 1.6rem;
+    }
+
+    .read-section p {
+      margin-bottom: 16px;
+      font-size: 1rem;
+      color: #444;
+    }
+
+    .btn-back {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 10px 18px;
+      background-color: #4a148c;
+      color: #fff;
+      border-radius: 6px;
+      text-decoration: none;
+      transition: background 0.3s ease;
+    }
+
+    .btn-back:hover {
+      background-color: #300b60;
+    }
+
+    footer {
+      background: #f8f8f8;
+      text-align: center;
+      padding: 20px 0;
+      margin-top: 50px;
+      border-top: 1px solid rgba(0, 0, 0, 0.05);
+    }
+
+    footer p {
+      color: #777;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Lnkspire Creative Drafts</h1>
+  </header>
+
+  <section class="read-section">
+    <img id="draftImage" src="./images/explore1.jpg" alt="Draft Cover" />
+    <h2 id="draftTitle">Crimson Horizon</h2>
+    <p id="draftDescription">
+      “Crimson Horizon” is a breathtaking intergalactic story of courage and redemption.  
+      Captain Lyra leads her crew into an uncharted nebula where time folds upon itself, revealing echoes of loss and hope.  
+      Each moment tests their humanity in the face of infinite unknowns.
+    </p>
+
+    <a href="index.html#explorer" class="btn-back">← Back to Explorer</a>
+  </section>
+
+  <footer>
+    <p>© 2025 Lnkspire | All Creative Works</p>
+  </footer>
+```html
+<script>
+const params = new URLSearchParams(window.location.search);
+const id = parseInt(params.get("id"));
+
+const drafts = [
+  // Explorer drafts (1–10)
+  { title: "Crimson Horizon", image: "explore1.jpg", text: "A breathtaking intergalactic story of courage and redemption..." },
+  { title: "Fallen City", image: "explore2.jpg", text: "In a dystopian future, hope flickers among ruins..." },
+  { title: "Shadow Letters", image: "explore3.jpg", text: "An archivist finds letters from a long-dead poet..." },
+  { title: "Infinite Dream", image: "explore4.jpg", text: "Reality bends when a dreamer begins shaping the waking world..." },
+  { title: "The Forgotten Path", image: "explore5.jpg", text: "Haunted by childhood memories, an explorer ventures into the forest..." },
+  { title: "Whispering Skies", image: "explore6.jpg", text: "While flying through a mysterious storm, pilot Ayla hears voices..." },
+  { title: "Neon Mirage", image: "explore7.jpg", text: "In a neon-lit city where reality is coded..." },
+  { title: "Echoes of Tomorrow", image: "explore8.jpg", text: "A scientist receives encrypted transmissions from her future self..." },
+  { title: "Wings of Dust", image: "explore9.jpg", text: "In a crumbling empire, a rebel leader finds love amidst chaos..." },
+  { title: "Serenade of Stars", image: "explore10.jpg", text: "A blind musician composes symphonies inspired by constellations..." },
+
+  // Others drafts (11–20)
+  { title: "Glass Hearts", image: "other1.jpg", text: "A short poem reflecting on fragility, love, and the courage to be seen." },
+  { title: "Paper Wings", image: "other2.jpg", text: "An ode to fleeting dreams that soar before fading into twilight skies." },
+  { title: "Silent Hour", image: "other3.jpg", text: "A quiet reflection on the beauty of stillness between moments." },
+  { title: "Echo Garden", image: "other4.jpg", text: "Every whisper leaves a bloom. Every memory plants a seed of light." },
+  { title: "Moonlit Solace", image: "other5.jpg", text: "A prose piece where the moon listens, and the soul speaks in silence." },
+  { title: "Veil of Mist", image: "other6.jpg", text: "A story about walking through uncertainty — finding light within fog." },
+  { title: "Rust & Petals", image: "other7.jpg", text: "Love blooms even in decay — a poetic contrast between beauty and loss." },
+  { title: "Canvas Rain", image: "other8.jpg", text: "Raindrops paint the soul — a visual metaphor for emotional rebirth." },
+  { title: "Twilight Veins", image: "other9.jpg", text: "Between dusk and dawn, the world breathes in hues of quiet healing." },
+  { title: "Celestial Whispers", image: "other10.jpg", text: "A lyrical short where the stars speak in verses only dreamers can hear." }
+];
+
+if (id && drafts[id - 1]) {
+  const { title, image, text } = drafts[id - 1];
+  document.getElementById("draftTitle").textContent = title;
+  document.getElementById("draftImage").src = `./images/${image}`;
+  document.getElementById("draftDescription").textContent = text;
+
+  const backBtn = document.querySelector(".btn-back");
+  backBtn.href = id <= 10 ? "index.html#explorer" : "others.html";
+}
+</script>
+```
+
+</body>
+</html>
+```

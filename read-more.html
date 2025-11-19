@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Read More | Screen Play Book</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      color: #333;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #0056b3;
+      color: #fff;
+      padding: 15px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 1.8rem;
+    }
+
+    .read-section {
+      max-width: 900px;
+      margin: 50px auto;
+      padding: 0 20px;
+    }
+
+    .read-section img {
+      width: 100%;
+      height: 400px;
+      object-fit: cover;
+      border-radius: 8px;
+      margin-bottom: 20px;
+    }
+
+    .read-section h2 {
+      color: #0056b3;
+      margin-bottom: 10px;
+    }
+
+    .read-section p {
+      margin-bottom: 16px;
+      font-size: 1rem;
+    }
+
+    .btn-back {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 10px 18px;
+      background-color: #0056b3;
+      color: #fff;
+      border-radius: 6px;
+      text-decoration: none;
+      transition: background 0.3s ease;
+    }
+
+    .btn-back:hover {
+      background-color: #003d80;
+    }
+
+    footer {
+      background: #f8f8f8;
+      text-align: center;
+      padding: 20px 0;
+      margin-top: 50px;
+      border-top: 1px solid rgba(0,0,0,0.05);
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Screen Play Book</h1>
+  </header>
+
+  <section class="read-section">
+    <img id="screenplayImage" src="./images/screenplay1.jpg" alt="Screenplay Cover">
+    <h2 id="screenplayTitle">The Last Dawn</h2>
+    <p id="screenplayDescription">
+      “The Last Dawn” is a gripping science fiction story that delves into humanity’s fight for survival in a rapidly collapsing world.  
+      The screenplay follows Captain Mira, a space pilot on a desperate mission to find a new home for humankind.  
+      With a perfect balance of action, emotion, and imagination, this story challenges the limits of courage and sacrifice.
+    </p>
+    <p>
+      As the dawn fades, the fate of billions rests in the hands of one woman — and one impossible choice.
+    </p>
+
+    <a href="screenplay.html" class="btn-back">← Back to Screenplays</a>
+  </section>
+
+  <footer>
+    <p>© 2025 Lnkspire | Screen Play Book</p>
+  </footer>
+
+  <script>
+    // Optional: Change content based on ?id= in the URL
+    const params = new URLSearchParams(window.location.search);
+    const id = params.get("id");
+    const titles = [
+      "The Last Dawn", "Hidden Secrets", "Journey Beyond", "Echoes of Time", "Shattered Reflections",
+      "Midnight Quest", "Whispers of the Sea", "City of Dreams", "The Forgotten Letter", "Fragments of Tomorrow"
+    ];
+    const images = [
+      "screenplay1.jpg", "screenplay2.jpg", "screenplay3.jpg", "screenplay4.jpg", "screenplay5.jpg",
+      "screenplay6.jpg", "screenplay7.jpg", "screenplay8.jpg", "screenplay9.jpg", "screenplay10.jpg"
+    ];
+
+    if (id && titles[id - 1]) {
+      document.getElementById("screenplayTitle").textContent = titles[id - 1];
+      document.getElementById("screenplayImage").src = `./images/${images[id - 1]}`;
+    }
+  </script>
+</body>
+</html>

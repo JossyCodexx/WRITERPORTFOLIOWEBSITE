@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Testimonials | King Melody Writer Portfolio</title>
+  <link rel="stylesheet" href="./css/testimony.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    /* ===== HERO SECTION ===== */
+    .hero {
+      position: relative;
+      width: 100%;
+      height: 100vh;
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      overflow: hidden;
+      font-family: "Poppins", sans-serif;
+    }
+
+    /* ===== HERO SLIDESHOW ANIMATION ===== */
+    .slideshow {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: -1;
+      overflow: hidden;
+    }
+
+    .slideshow img {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100vw;
+      height: 100vh;
+      object-fit: cover;
+      opacity: 0;
+      animation: slideShow 15s infinite;
+    }
+
+    .slideshow img:nth-child(1) { animation-delay: 0s; }
+    .slideshow img:nth-child(2) { animation-delay: 5s; }
+    .slideshow img:nth-child(3) { animation-delay: 10s; }
+
+    @keyframes slideShow {
+      0% { opacity: 0; }
+      10% { opacity: 1; }
+      30% { opacity: 1; }
+      40% { opacity: 0; }
+      100% { opacity: 0; }
+    }
+
+    /* ===== HERO CONTENT ===== */
+    .hero-content {
+      z-index: 1;
+      background: rgba(0, 0, 0, 0.6);
+      padding: 40px;
+      border-radius: 15px;
+      max-width: 700px;
+      animation: fadeInUp 1.5s ease;
+    }
+
+    .hero-content h1 {
+      font-size: 3rem;
+      margin-bottom: 15px;
+    }
+
+    .hero-content .accent {
+      color: #ff9800;
+    }
+
+    .hero-content .tagline {
+      font-size: 1.3rem;
+      margin-bottom: 10px;
+      color: #ffebcd;
+    }
+
+    .hero-content .description {
+      font-size: 1rem;
+      line-height: 1.6;
+      margin-bottom: 25px;
+    }
+
+    .hero-buttons .btn {
+      padding: 10px 20px;
+      border-radius: 5px;
+      margin: 5px;
+      font-weight: 500;
+      text-decoration: none;
+      transition: 0.3s ease;
+      display: inline-block;
+    }
+
+    .btn.primary {
+      background: #ff9800;
+      color: #fff;
+    }
+
+    .btn.primary:hover {
+      background: #ffa733;
+    }
+
+    .btn.outline {
+      border: 2px solid #ff9800;
+      color: #ff9800;
+      background: transparent;
+    }
+
+    .btn.outline:hover {
+      background: #ff9800;
+      color: #fff;
+    }
+
+    @keyframes fadeInUp {
+      0% { opacity: 0; transform: translateY(20px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+
+    /* ===== TESTIMONIALS SECTION ===== */
+    section.testimonials {
+      padding: 80px 20px;
+      background: #f8f9fa;
+      font-family: "Poppins", sans-serif;
+    }
+
+    .testimonials .container {
+      max-width: 1100px;
+      margin: auto;
+      text-align: center;
+    }
+
+    .section-title {
+      font-size: 2.2rem;
+      color: #333;
+      margin-bottom: 50px;
+      position: relative;
+    }
+
+    .section-title::after {
+      content: "";
+      width: 80px;
+      height: 3px;
+      background: #ff9800;
+      display: block;
+      margin: 10px auto 0;
+    }
+
+    .testimonial-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+    }
+
+    .testimonial-card {
+      background: #fff;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+      transition: 0.3s ease;
+    }
+
+    .testimonial-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .testimonial-card img {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 15px;
+    }
+
+    .testimonial-card h3 {
+      color: #ff9800;
+      margin-bottom: 10px;
+      font-size: 1.1rem;
+    }
+
+    .testimonial-card p {
+      color: #555;
+      line-height: 1.6;
+      font-size: 0.95rem;
+    }
+
+    .testimonial-card .role {
+      font-size: 0.85rem;
+      color: #888;
+      margin-top: 5px;
+    }
+
+    footer {
+      background: #111;
+      color: #ccc;
+      padding: 20px 10px;
+      text-align: center;
+      margin-top: 60px;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  
+    
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar">
+    <a href="index.html" class="logo">
+      <img src="./images/logo1.png" alt="Lnkspire Logo">
+    </a>
+
+    <button class="menu-toggle" id="menu-toggle">&#9776;</button>
+
+    <ul class="nav-links" id="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="service.html">Services</a></li>
+      <li><a href="project.html">Projects</a></li>
+
+      <!-- Resume Dropdown -->
+      <li class="dropdown">
+        <a href="#">Resume</a>
+        <ul class="dropdown-menu">
+          <li><a href="screenplays.html">Screen Play Book</a></li>
+          <li><a href="page-explorer.html">Page Explorer</a></li>
+          <li><a href="others.html">Others</a></li>
+          <li><a href="enquiry.html">Enquiry</a></li>
+          <li><a href="collaborate.html">Collaborate</a></li>
+        </ul>
+      </li>
+
+      <li><a href="testimony.html">Testimonials</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section id="testimonial-hero" class="hero">
+    <div class="slideshow">
+      <img src="./images/testimonial1.jpg" alt="Client Collaboration">
+      <img src="./images/testimonial2.jpg" alt="Writer at Work">
+      <img src="./images/testimonial3.jpg" alt="Positive Reviews">
+    </div>
+
+    <div class="hero-content">
+      <h1>Client <span class="accent">Testimonials</span></h1>
+      <p class="tagline">Words that Inspire. Feedback that Matters.</p>
+      <p class="description">
+        Hear what my clients have to say about working with me — from  
+        brand storytelling to personalized writing projects that deliver results.
+      </p>
+      <div class="hero-buttons">
+        <a href="View-My-Work.html" class="btn primary">View-My-Work</a>
+        <a href="hire-Me.html" class="btn outline">hire-Me</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS SECTION -->
+  <section id="testimonials" class="testimonials">
+    <div class="container">
+      <h2 class="section-title">What My Clients Say</h2>
+
+      <div class="testimonial-grid">
+        <div class="testimonial-card">
+          <img src="./images/client1.jpg" alt="Client 1">
+          <h3>Sarah Johnson</h3>
+          <p>"King Melody brought my brand’s story to life. His words captured our mission perfectly — highly recommended!"</p>
+          <p class="role">CEO, BrightWave Media</p>
+        </div>
+
+        <div class="testimonial-card">
+          <img src="./images/client2.jpg" alt="Client 2">
+          <h3>Michael Lee</h3>
+          <p>"Professional, punctual, and incredibly creative. He understands tone and storytelling like no other."</p>
+          <p class="role">Founder, UrbanThinkers</p>
+        </div>
+
+        <div class="testimonial-card">
+          <img src="./images/client3.jpg" alt="Client 3">
+          <h3>Olivia Carter</h3>
+          <p>"Every project exceeded expectations! The content was powerful, emotional, and perfectly aligned with our brand."</p>
+          <p class="role">Marketing Manager, LifeCore</p>
+        </div>
+
+        <div class="testimonial-card">
+          <img src="./images/client4.jpg" alt="Client 4">
+          <h3>James Anderson</h3>
+          <p>"He’s a rare writer who can blend creativity with professionalism. A pleasure to collaborate with!"</p>
+          <p class="role">Director, WordWise Agency</p>
+        </div>
+
+        <div class="testimonial-card">
+          <img src="./images/client5.jpg" alt="Client 5">
+          <h3>Emily White</h3>
+          <p>"King Melody turned my blog into a brand. His storytelling skills helped me grow a loyal audience."</p>
+          <p class="role">Blogger & Entrepreneur</p>
+        </div>
+
+        <div class="testimonial-card">
+          <img src="./images/client6.jpg" alt="Client 6">
+          <h3>Daniel Brown</h3>
+          <p>"The editing and proofreading work was flawless. My book now reads like a masterpiece!"</p>
+          <p class="role">Author, "Mind in Motion"</p>
+        </div>
+
+        <div class="testimonial-card">
+          <img src="./images/client7.jpg" alt="Client 7">
+          <h3>Grace Kim</h3>
+          <p>"An absolute professional. Every deadline met, every piece of writing better than I imagined."</p>
+          <p class="role">Project Lead, ThinkSmart Studios</p>
+        </div>
+
+        <div class="testimonial-card">
+          <img src="./images/client8.jpg" alt="Client 8">
+          <h3>Richard Collins</h3>
+          <p>"The SEO articles delivered by King Melody boosted our traffic by over 40% in three months!"</p>
+          <p class="role">Digital Strategist, WebBoost</p>
+        </div>
+
+        <div class="testimonial-card">
+          <img src="./images/client9.jpg" alt="Client 9">
+          <h3>Isabella Lopez</h3>
+          <p>"He’s a storyteller at heart. His words breathe emotion and depth — exactly what our campaign needed."</p>
+          <p class="role">Creative Director, Horizon Brands</p>
+        </div>
+
+        <div class="testimonial-card">
+          <img src="./images/client10.jpg" alt="Client 10">
+          <h3>David Green</h3>
+          <p>"If you want words that connect, convert, and inspire — King Melody is the writer to call."</p>
+          <p class="role">CEO, MarketMove Solutions</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+<!-- Footer Section -->
+<footer class="footer">
+  <div class="footer-container">
+    <!-- Brand Info -->
+    <div class="footer-col">
+      <h2 class="footer-logo">Lnk<span>spire</span></h2>
+      <p>Professional writer delivering stories, articles, and content that inspire and engage readers worldwide.</p>
+      <div class="social-icons">
+        <a href="https://youtube.com" target="_blank" rel="noopener noreferrer"><i class="fab fa-youtube"></i></a>
+      <a href="https://www.facebook.com/share/16Hv3R6sgG/" target="_blank"><i class="fab fa-facebook"></i></a>
+      <a href="https://www.instagram.com/pascalgoodsnr" target="_blank"><i class="fab fa-instagram"></i></a>
+      <a href="https://www.tiktok.com/@paschalgoodsnr?_t=ZS-8zrbGdQ5zXA&_r=1" target="_blank"><i class="fab fa-tiktok"></i></a>
+      <a href="https://wa.me/+2347061278308" target="_blank"><i class="fab fa-whatsapp"></i></a>
+      </div>
+    </div>
+
+    <!-- Quick Links -->
+    <div class="footer-col">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- Services -->
+    <div class="footer-col">
+      <h3>Services</h3>
+      <ul>
+        <li><a href="#">Content Writing</a></li>
+        <li><a href="#">Copywriting</a></li>
+        <li><a href="#">Editing & Proofreading</a></li>
+        <li><a href="#">SEO Articles</a></li>
+        <li><a href="#">Storytelling</a></li>
+      </ul>
+    </div>
+
+    <!-- Contact Info -->
+    <div class="footer-col">
+      <h3>Contact Me</h3>
+      <p><i class="fas fa-map-marker-alt"></i> Lagos, Nigeria</p>
+      <p><i class="fas fa-phone-alt"></i> +234 901 234 5678</p>
+      <p><i class="fas fa-envelope"></i> Lnkspire@example.com</p>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2025Lnkspireghts Reserved.</p>
+  </div>
+</footer>
+
+ <script src="./Js/testimony.js"></script>
+</body>
+</html>

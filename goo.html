@@ -1,0 +1,211 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lnkspire Navbar</title>
+  <style>
+    /* ===== Reset small things ===== */
+    * { box-sizing: border-box; margin:0; padding:0; }
+    ul { list-style: none; }
+    a { text-decoration: none; color: inherit; }
+
+    /* ===== Navbar container ===== */
+    .navbar {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      padding: 12px 18px;
+      background: #fff;
+      border-bottom: 1px solid rgba(0,0,0,0.06);
+      position: relative;
+      z-index: 1000;
+    }
+
+    .logo img {
+      height: 48px;
+      display: block;
+    }
+
+    /* ===== Toggle button (hidden on desktop) ===== */
+    .menu-toggle {
+      display: none;
+      font-size: 26px;
+      color: #0056b3;
+      cursor: pointer;
+      margin-left: auto;
+      background: none;
+      border: none;
+    }
+
+    /* ===== Nav links ===== */
+    .nav-links {
+      display: flex;
+      gap: 18px;
+      margin-left: auto;
+      align-items: center;
+    }
+
+    .nav-links li a {
+      display: inline-block;
+      padding: 6px 8px;
+      color: #0056b3;
+      font-weight: 500;
+    }
+
+    /* ===== Dropdown (desktop) ===== */
+    .dropdown {
+      position: relative;
+      cursor: pointer;
+    }
+
+    .dropdown > a::after {
+      content: " ▼";
+      font-size: 0.7em;
+    }
+
+    .dropdown-menu {
+      display: none;
+      position: absolute;
+      top: 100%;
+      left: 0;
+      flex-direction: column;
+      background: #fff;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+      border-radius: 4px;
+      min-width: 210px;
+      overflow: hidden;
+    }
+
+    .dropdown-menu li a {
+      padding: 10px 14px;
+      border-bottom: 1px solid rgba(0,0,0,0.04);
+      color: #0056b3;
+      display: block;
+    }
+
+    .dropdown:hover .dropdown-menu {
+      display: flex; /* Desktop hover */
+    }
+
+    /* Hover effect */
+    .dropdown-menu li a:hover {
+      background: #f0f0f0;
+    }
+
+    /* ===== Mobile styles ===== */
+    @media (max-width: 900px) {
+      .menu-toggle { display: block; }
+
+      .nav-links {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 100%;
+        right: 0;
+        left: 0;
+        width: 100%;
+        background: #fff;
+        box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+      }
+
+      .nav-links.show { display: flex; }
+
+      .nav-links li { width: 100%; }
+
+      .nav-links li a {
+        padding: 14px 18px;
+        border-bottom: 1px solid rgba(0,0,0,0.06);
+      }
+
+      /* Dropdown on mobile */
+      .dropdown-menu {
+        display: none;
+        flex-direction: column;
+        background: #f9f9f9;
+        box-shadow: none;
+        position: static;
+      }
+
+      .dropdown.open .dropdown-menu {
+        display: flex; /* only open when JS adds .open */
+      }
+    }
+
+    /* Active link styling */
+    .nav-links a.active {
+      font-weight: 700;
+      color: #003d80;
+    }
+  </style>
+
+
+
+
+</head>
+<body>
+
+
+
+    
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar">
+    <a href="index.html" class="logo">
+      <img src="./images/logo1.png" alt="Lnkspire Logo">
+    </a>
+
+    <button class="menu-toggle" id="menu-toggle">&#9776;</button>
+
+    <ul class="nav-links" id="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="service.html">Services</a></li>
+      <li><a href="project.html">Projects</a></li>
+
+      <!-- Resume Dropdown -->
+      <li class="dropdown">
+        <a href="#">Resume</a>
+        <ul class="dropdown-menu">
+          <li><a href="screenplay.html">Screen Play Book</a></li>
+          <li><a href="page-explorer.html">Page Explorer</a></li>
+          <li><a href="others.html">Others</a></li>
+          <li><a href="enquiry.html">Enquiry</a></li>
+          <li><a href="collaborate.html">Collaborate</a></li>
+        </ul>
+      </li>
+
+      <li><a href="testimony.html">Testimonials</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </header>
+
+
+
+
+  <!-- ===== JS ===== -->
+  <script>
+    // Mobile menu toggle
+    const menuToggle = document.getElementById('menu-toggle');
+    const navLinks = document.getElementById('nav-links');
+
+    menuToggle.addEventListener('click', () => {
+      navLinks.classList.toggle('show');
+    });
+
+    // Mobile dropdown toggle
+    const dropdowns = document.querySelectorAll('.dropdown');
+
+    dropdowns.forEach(drop => {
+      drop.addEventListener('click', (e) => {
+        if (window.innerWidth <= 900) {
+          e.preventDefault(); // prevent link navigation
+          drop.classList.toggle('open');
+        }
+      });
+    });
+  </script>
+
+</body>
+</html>

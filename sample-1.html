@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@300;400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <title>Feature: The Future of Education</title>
+  <link rel="stylesheet" href="./css/sample-1.css">
+  <style>
+    
+
+    /* Image Animation Section */
+    .image-slider {
+      position: relative;
+      max-width: 100%;
+      height: 400px;
+      overflow: hidden;
+    }
+
+    .image-slider img {
+      width: 100%;
+      height: 400px;
+      object-fit: cover;
+      position: absolute;
+      top: 0;
+      left: 0;
+      opacity: 0;
+      transition: opacity 1.5s ease-in-out;
+    }
+
+    .image-slider img.active {
+      opacity: 1;
+    }
+
+    main {
+      max-width: 900px;
+      margin: 40px auto;
+      background: #fff;
+      padding: 40px;
+      border-radius: 12px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+    }
+
+    main h2 {
+      font-size: 24px;
+      margin-top: 0;
+      color: #007bff;
+    }
+
+    p {
+      margin-bottom: 20px;
+      text-align: justify;
+    }
+
+    .back-btn {
+      display: inline-block;
+      margin-top: 25px;
+      background: #007bff;
+      color: #fff;
+      padding: 12px 25px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: 500;
+      transition: background 0.3s;
+    }
+
+    .back-btn:hover {
+      background: #0056b3;
+    }
+  </style>
+</head>
+<body>
+
+    
+  
+    
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar">
+    <a href="index.html" class="logo">
+      <img src="./images/logo1.png" alt="Lnkspire Logo">
+    </a>
+
+    <button class="menu-toggle" id="menu-toggle">&#9776;</button>
+
+    <ul class="nav-links" id="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="service.html">Services</a></li>
+      <li><a href="project.html">Projects</a></li>
+
+      <!-- Resume Dropdown -->
+      <li class="dropdown">
+        <a href="#">Resume</a>
+        <ul class="dropdown-menu">
+          <li><a href="screenplays.html">Screen Play Book</a></li>
+          <li><a href="page-explorer.html">Page Explorer</a></li>
+          <li><a href="others.html">Others</a></li>
+          <li><a href="enquiry.html">Enquiry</a></li>
+          <li><a href="collaborate.html">Collaborate</a></li>
+           <li><a href="View-My-Work.html">View-My-Work</a></li>
+          <li><a href="Join-The-Community.html">Join-The-Community</a></li>
+        </ul>
+      </li>
+
+      <li><a href="testimony.html">Testimonials</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </header>
+
+
+  <!-- Image Animation Section -->
+  <section class="image-slider">
+    <img src="./images/education1.jpg" alt="Smart Classroom" class="active">
+    <img src="./images/education2.jpg" alt="AI Learning Platform">
+    <img src="./images/education3.jpg" alt="Students with VR Headsets">
+  </section>
+
+  <main>
+    <h2>Introduction</h2>
+    <p>
+      Education is undergoing one of the most significant transformations in history. 
+      With the rapid advancement of technology, the classroom of the future is no longer 
+      confined to four walls. Adaptive learning platforms, powered by artificial intelligence, 
+      are reshaping how teachers teach and how students learn.
+    </p>
+
+    <h2>What Is Adaptive Learning?</h2>
+    <p>
+      Adaptive learning is an educational method that uses algorithms and data analytics 
+      to tailor learning experiences to individual students. Instead of a one-size-fits-all 
+      approach, adaptive systems identify each learner’s strengths and weaknesses, 
+      offering personalized content and pacing.
+    </p>
+
+    <h2>The Classroom of Tomorrow</h2>
+    <p>
+      Tomorrow’s classrooms will blend virtual and physical spaces. Students might attend 
+      lessons through VR headsets, explore 3D environments, or interact with AI tutors 
+      capable of real-time feedback. Teachers will focus more on mentorship, creativity, 
+      and problem-solving rather than rote instruction.
+    </p>
+
+    <h2>Challenges Ahead</h2>
+    <p>
+      Despite the benefits, adaptive learning also brings challenges such as data privacy, 
+      equity in access to technology, and the need for proper teacher training. 
+      The future of education must balance innovation with inclusivity.
+    </p>
+
+    <h2>Conclusion</h2>
+    <p>
+      The evolution of education is unstoppable. Adaptive learning is not just a trend; 
+      it’s the foundation of a more personalized and effective system. By combining technology 
+      with human insight, we can create classrooms that inspire curiosity and prepare students 
+      for the challenges of the 21st century.
+    </p>
+
+    <a href="index.html" class="back-btn">← Back to Home</a>
+  </main>
+
+  <script>
+    const slides = document.querySelectorAll('.image-slider img');
+    let current = 0;
+
+    setInterval(() => {
+      slides[current].classList.remove('active');
+      current = (current + 1) % slides.length;
+      slides[current].classList.add('active');
+    }, 4000);
+  </script>
+
+
+
+
+
+
+
+
+
+<!-- Footer Section -->
+<footer class="footer">
+  <div class="footer-container">
+    <!-- Brand Info -->
+    <div class="footer-col">
+      <h2 class="footer-logo">Lnks<span>pire</span></h2>
+      <p>Professional writer delivering stories, articles, and content that inspire and engage readers worldwide.</p>
+      <div class="social-icons">
+        <a href="https://youtube.com" target="_blank" rel="noopener noreferrer"><i class="fab fa-youtube"></i></a>
+      <a href="https://www.facebook.com/" target="_blank"><i class="fab fa-facebook"></i></a>
+      <a href="https://www.instagram.com/" target="_blank"><i class="fab fa-instagram"></i></a>
+      <a href="https://www.tiktok.com/" target="_blank"><i class="fab fa-tiktok"></i></a>
+      <a href="https://wa.me/+2348034141117" target="_blank"><i class="fab fa-whatsapp"></i></a>
+      </div>
+    </div>
+
+    <!-- Quick Links -->
+    <div class="footer-col">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="service.html">Services</a></li>
+        <li><a href="project.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- Services -->
+    <div class="footer-col">
+      <h3>Services</h3>
+      <ul>
+         <li><a href="#">Content Writing</a></li>
+        <li><a href="#">Copywriting</a></li>
+        <li><a href="#">Editing & Proofreading</a></li>
+        <li><a href="#">SEO Articles</a></li>
+        <li><a href="#">Storytelling</a></li>
+      </ul>
+    </div>
+
+    <!-- Contact Info -->
+    <div class="footer-col">
+      <h3>Contact Me</h3>
+      <p><i class="fas fa-map-marker-alt"></i> Lagos, Nigeria</p>
+      <p><i class="fas fa-phone-alt"></i> +234 901 234 5678</p>
+      <p><i class="fas fa-envelope"></i> Lnkspire@example.com</p>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p class="ppp">&copy; 2025Lnkspireghts Reserved.</p>
+  </div>
+</footer>
+
+ <script src="./Js/sample-1.js"></script>
+</body>
+</html>

@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Feature: Digital Nomads</title>
+  <link rel="stylesheet" href="./css/sample-5.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@300;400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    /* === Hero Section with Image Slider === */
+    .hero-section {
+      position: relative;
+      max-width: 100%;
+      height: 400px;
+      overflow: hidden;
+      opacity: 0;
+      transform: translateY(40px);
+      animation: fadeInUp 1.2s ease-out 0.3s forwards;
+    }
+
+    .hero-section img {
+      width: 100%;
+      height: 400px;
+      object-fit: cover;
+      position: absolute;
+      top: 0;
+      left: 0;
+      opacity: 0;
+      transition: opacity 1.5s ease-in-out;
+    }
+
+    .hero-section img.active {
+      opacity: 1;
+    }
+
+    .hero-content {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      color: #fff;
+      text-align: center;
+      background: rgba(0, 0, 0, 0.4);
+      padding: 20px 30px;
+      border-radius: 12px;
+      animation: fadeInUp 1.2s ease-out 0.6s forwards;
+      opacity: 0;
+    }
+
+    .hero-content h2 {
+      font-size: 32px;
+      margin: 0 0 10px;
+    }
+
+    .hero-content p {
+      font-size: 16px;
+      margin: 0;
+    }
+
+    /* === Article Section === */
+    .article-section {
+      max-width: 900px;
+      margin: 50px auto;
+      background: #fff;
+      padding: 40px;
+      border-radius: 12px;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+      opacity: 0;
+      transform: translateY(40px);
+      animation: fadeInUp 1.2s ease-out 0.8s forwards;
+    }
+
+    .article-section h2 {
+      color: #0a9396;
+      font-size: 24px;
+      margin-top: 0;
+    }
+
+    p {
+      text-align: justify;
+      margin-bottom: 20px;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #0a9396;
+      color: #fff;
+      padding: 12px 25px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: 500;
+      transition: background 0.3s, transform 0.3s;
+    }
+
+    .btn:hover {
+      background: #056f70;
+      transform: translateY(-2px);
+    }
+
+    /* === Animations === */
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(40px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar">
+    <a href="index.html" class="logo">
+      <img src="./images/logo1.png" alt="Lnkspire Logo">
+    </a>
+
+    <button class="menu-toggle" id="menu-toggle">&#9776;</button>
+
+    <ul class="nav-links" id="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="service.html">Services</a></li>
+      <li><a href="project.html">Projects</a></li>
+
+      <li class="dropdown">
+        <a href="#">Resume</a>
+        <ul class="dropdown-menu">
+          <li><a href="screenplays.html">Screen Play Book</a></li>
+          <li><a href="page-explorer.html">Page Explorer</a></li>
+          <li><a href="others.html">Others</a></li>
+          <li><a href="enquiry.html">Enquiry</a></li>
+          <li><a href="collaborate.html">Collaborate</a></li>
+          <li><a href="View-My-Work.html">View-My-Work</a></li>
+          <li><a href="Join-The-Community.html">Join-The-Community</a></li>
+        </ul>
+      </li>
+
+      <li><a href="testimony.html">Testimonials</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </header>
+
+  <!-- === HERO SECTION === -->
+  <section class="hero-section">
+    <img src="images/digital1.jpg" alt="Digital Nomad in Nature" class="active">
+    <img src="images/digital2.jpg" alt="Remote Working in Café">
+    <img src="images/digital3.jpg" alt="Traveler with Laptop">
+    <div class="hero-content">
+      <h2>Feature: Digital Nomads</h2>
+      <p>Exploring the rise of remote work and global lifestyle trends.</p>
+    </div>
+  </section>
+
+  <!-- === ARTICLE SECTION === -->
+  <section class="article-section">
+    <h2>Digital Nomads: Redefining Work and Life</h2>
+
+    <p>The modern workforce is undergoing one of the most profound transformations in history. The rise of <strong>digital nomads</strong> — professionals who work remotely while traveling the world — has redefined how we perceive productivity, purpose, and personal freedom. No longer confined to office cubicles, these global citizens have embraced a lifestyle that blends career growth with cultural exploration.</p>
+
+    <p>At its core, the digital nomad movement represents a shift in priorities. People are seeking balance — the ability to contribute meaningfully to their careers while enjoying the flexibility to live life on their own terms. The traditional 9-to-5 routine is giving way to results-based work models, where output matters more than physical presence. This shift has been fueled by technology, globalization, and a growing desire for autonomy.</p>
+
+    <h3>The Technology That Powers Freedom</h3>
+    <p>Technology has been the backbone of this new way of living. High-speed internet, cloud-based collaboration tools, and virtual communication platforms have made it possible for teams to operate seamlessly across continents. Whether it’s a designer in Bali, a marketer in Lisbon, or a software engineer in Lagos, digital nomads remain connected to their clients and colleagues in real time.</p>
+
+    <p>Applications like <strong>Zoom</strong>, <strong>Slack</strong>, <strong>Trello</strong>, and <strong>Notion</strong> have created a virtual workspace where distance is no longer a barrier. Online payment systems like PayPal, Wise, and cryptocurrency solutions further enable freelancers and entrepreneurs to transact globally without borders.</p>
+
+    <h3>How Companies Are Adapting</h3>
+    <p>Forward-thinking companies have embraced this new era by introducing flexible and hybrid work arrangements. Many startups are now fully remote, while larger corporations are restructuring operations to accommodate distributed teams. For businesses, this shift expands access to global talent, reduces overhead costs, and enhances employee satisfaction.</p>
+
+    <p>Countries have also taken notice. Nations like <strong>Estonia</strong>, <strong>Portugal</strong>, <strong>Barbados</strong>, and <strong>Thailand</strong> now offer <strong>Digital Nomad Visas</strong>, allowing remote workers to live and work legally for extended periods. These initiatives have created new economic opportunities, particularly for local communities that cater to nomadic professionals.</p>
+
+    <h3>The Human Side of Remote Living</h3>
+    <p>Behind the appealing Instagram photos of beachside laptops lies a more complex reality. Constant movement can bring loneliness, cultural adjustment, and burnout. Many digital nomads struggle with maintaining relationships, healthcare, and stability. Success in this lifestyle requires discipline, adaptability, and emotional intelligence.</p>
+
+    <p>To address these challenges, global communities and coworking networks have emerged. Platforms like <strong>Nomad List</strong> and <strong>Remote Year</strong> help digital nomads find like-minded individuals, affordable housing, and safe destinations. These networks foster belonging and collaboration, turning what could be an isolating experience into one of connection and growth.</p>
+
+    <h3>The Future of Work Is Borderless</h3>
+    <p>As the global economy continues to evolve, digital nomadism is no longer just a trend — it’s a preview of the future of work. Organizations are becoming more decentralized, prioritizing skills and creativity over geography. Education systems, too, are adapting, with many young professionals seeking online degrees and digital skills that support a mobile lifestyle.</p>
+
+    <p>Looking ahead, artificial intelligence, automation, and virtual reality could further reshape remote collaboration. Imagine attending meetings through immersive VR environments or using AI-powered assistants to manage tasks while traveling. The boundaries between the physical and digital workspace will continue to fade.</p>
+
+    <p>Ultimately, the digital nomad lifestyle represents more than a career choice — it’s a cultural movement that celebrates freedom, diversity, and innovation. It challenges outdated norms and invites people to design their own version of success. In a world increasingly connected yet craving authenticity, digital nomads are leading the way toward a more purposeful and borderless future.</p>
+
+    <a href="index.html" class="btn">← Back to Home</a>
+  </section>
+
+  <!-- === FOOTER === -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-col">
+        <h2 class="footer-logo">Lnks<span>pire</span></h2>
+        <p>Professional writer delivering stories, articles, and content that inspire and engage readers worldwide.</p>
+        <div class="social-icons">
+          <a href="https://youtube.com" target="_blank"><i class="fab fa-youtube"></i></a>
+          <a href="https://www.facebook.com/" target="_blank"><i class="fab fa-facebook"></i></a>
+          <a href="https://www.instagram.com/" target="_blank"><i class="fab fa-instagram"></i></a>
+          <a href="https://www.tiktok.com/" target="_blank"><i class="fab fa-tiktok"></i></a>
+          <a href="https://wa.me/+2348034141117" target="_blank"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="service.html">Services</a></li>
+          <li><a href="project.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>Services</h3>
+        <ul>
+          <li><a href="#">Content Writing</a></li>
+          <li><a href="#">Copywriting</a></li>
+          <li><a href="#">Editing & Proofreading</a></li>
+          <li><a href="#">SEO Articles</a></li>
+          <li><a href="#">Storytelling</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>Contact Me</h3>
+        <p><i class="fas fa-map-marker-alt"></i> Lagos, Nigeria</p>
+        <p><i class="fas fa-phone-alt"></i> +234 901 234 5678</p>
+        <p><i class="fas fa-envelope"></i> Lnkspire@example.com</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p class="ppp" >&copy; 2025 Lnkspire. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- === JAVASCRIPT FOR IMAGE SLIDER === -->
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const slides = document.querySelectorAll('.hero-section img');
+      let current = 0;
+
+      function showNextSlide() {
+        slides[current].classList.remove('active');
+        current = (current + 1) % slides.length;
+        slides[current].classList.add('active');
+      }
+
+      setInterval(showNextSlide, 4000);
+    });
+  </script>
+</body>
+</html>

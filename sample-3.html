@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@300;400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <title>Series: Voices From the City</title>
+  <link rel="stylesheet" href="./css/sample-3.css">
+  <style>
+
+    /* Image Animation Section */
+    .image-slider {
+      position: relative;
+      max-width: 100%;
+      height: 400px;
+      overflow: hidden;
+    }
+
+    .image-slider img {
+      width: 100%;
+      height: 400px;
+      object-fit: cover;
+      position: absolute;
+      top: 0;
+      left: 0;
+      opacity: 0;
+      transition: opacity 1.5s ease-in-out;
+    }
+
+    .image-slider img.active {
+      opacity: 1;
+    }
+
+    main {
+      max-width: 900px;
+      margin: 40px auto;
+      background: #fff;
+      padding: 40px;
+      border-radius: 12px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+    }
+
+    main h2 {
+      font-size: 24px;
+      margin-top: 0;
+      color: #6a0dad;
+    }
+
+    p {
+      margin-bottom: 20px;
+      text-align: justify;
+    }
+
+    .back-btn {
+      display: inline-block;
+      margin-top: 25px;
+      background: #6a0dad;
+      color: #fff;
+      padding: 12px 25px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: 500;
+      transition: background 0.3s;
+    }
+
+    .back-btn:hover {
+      background: #520a8a;
+    }
+  </style>
+</head>
+<body>
+
+
+  
+    
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar">
+    <a href="index.html" class="logo">
+      <img src="./images/logo1.png" alt="Lnkspire Logo">
+    </a>
+
+    <button class="menu-toggle" id="menu-toggle">&#9776;</button>
+
+    <ul class="nav-links" id="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="service.html">Services</a></li>
+      <li><a href="project.html">Projects</a></li>
+
+      <!-- Resume Dropdown -->
+      <li class="dropdown">
+        <a href="#">Resume</a>
+        <ul class="dropdown-menu">
+          <li><a href="screenplays.html">Screen Play Book</a></li>
+          <li><a href="page-explorer.html">Page Explorer</a></li>
+          <li><a href="others.html">Others</a></li>
+          <li><a href="enquiry.html">Enquiry</a></li>
+          <li><a href="collaborate.html">Collaborate</a></li>
+           <li><a href="View-My-Work.html">View-My-Work</a></li>
+          <li><a href="Join-The-Community.html">Join-The-Community</a></li>
+        </ul>
+      </li>
+
+      <li><a href="testimony.html">Testimonials</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </header>
+
+
+
+  <!-- Image Animation Section -->
+  <section class="image-slider">
+    <img src="images/city1.jpg" alt="Urban Life" class="active">
+    <img src="images/city2.jpg" alt="City Market">
+    <img src="images/city3.jpg" alt="Evening Skyline">
+  </section>
+
+  <main>
+    <h2>Introduction</h2>
+    <p>
+      The city never sleeps — its rhythm pulsing through streets, markets, and train stations. 
+      “Voices From the City” is a series that captures the stories, emotions, and ordinary moments 
+      that define urban life. Each piece brings forward a perspective often overlooked amid the noise.
+    </p>
+
+    <h2>The Morning Rush</h2>
+    <p>
+      Every morning, thousands move in unison — buses filled with tired eyes and coffee cups. 
+      There’s beauty in the repetition: the vendor’s call, the newspaper rustle, the distant hum 
+      of traffic. The city, in all its chaos, somehow works in harmony.
+    </p>
+
+    <h2>Echoes of the Market</h2>
+    <p>
+      The marketplace is a living organism — colorful, loud, unpredictable. Vendors know each 
+      other by voice, not name. Bargains turn into laughter. For many, it’s not just where they 
+      earn; it’s where they belong. 
+    </p>
+
+    <h2>Hidden Corners</h2>
+    <p>
+      Beyond skyscrapers and boulevards lie forgotten alleys filled with murals, stray cats, 
+      and quiet cafés. These corners tell stories of resilience — of artists, dreamers, and 
+      wanderers who find meaning in the overlooked.
+    </p>
+
+    <h2>Reflections at Dusk</h2>
+    <p>
+      As lights flicker on and the skyline glows, the city exhales. Amid the rush, there’s a 
+      stillness — a reminder that every window hides a story, every passerby carries a dream. 
+      The city doesn’t just contain life; it creates it.
+    </p>
+
+    <h2>Conclusion</h2>
+    <p>
+      “Voices From the City” celebrates the pulse of modern life — imperfect, restless, and 
+      deeply human. In the heart of the city, we don’t just find noise and movement; we find 
+      ourselves reflected in its rhythm.
+    </p>
+
+    <a href="index.html" class="back-btn">← Back to Home</a>
+  </main>
+
+  <script>
+    const slides = document.querySelectorAll('.image-slider img');
+    let current = 0;
+
+    setInterval(() => {
+      slides[current].classList.remove('active');
+      current = (current + 1) % slides.length;
+      slides[current].classList.add('active');
+    }, 4000);
+  </script>
+
+
+
+
+
+
+
+
+<!-- Footer Section -->
+<footer class="footer">
+  <div class="footer-container">
+    <!-- Brand Info -->
+    <div class="footer-col">
+      <h2 class="footer-logo">Lnks<span>pire</span></h2>
+      <p>Professional writer delivering stories, articles, and content that inspire and engage readers worldwide.</p>
+      <div class="social-icons">
+        <a href="https://youtube.com" target="_blank" rel="noopener noreferrer"><i class="fab fa-youtube"></i></a>
+      <a href="https://www.facebook.com/" target="_blank"><i class="fab fa-facebook"></i></a>
+      <a href="https://www.instagram.com/" target="_blank"><i class="fab fa-instagram"></i></a>
+      <a href="https://www.tiktok.com/" target="_blank"><i class="fab fa-tiktok"></i></a>
+      <a href="https://wa.me/+2348034141117" target="_blank"><i class="fab fa-whatsapp"></i></a>
+      </div>
+    </div>
+
+    <!-- Quick Links -->
+    <div class="footer-col">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="service.html">Services</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- Services -->
+    <div class="footer-col">
+      <h3>Services</h3>
+      <ul>
+        <li><a href="#">Content Writing</a></li>
+        <li><a href="#">Copywriting</a></li>
+        <li><a href="#">Editing & Proofreading</a></li>
+        <li><a href="#">SEO Articles</a></li>
+        <li><a href="#">Storytelling</a></li>
+      </ul>
+    </div>
+
+    <!-- Contact Info -->
+    <div class="footer-col">
+      <h3>Contact Me</h3>
+      <p><i class="fas fa-map-marker-alt"></i> Lagos, Nigeria</p>
+      <p><i class="fas fa-phone-alt"></i> +234 901 234 5678</p>
+      <p><i class="fas fa-envelope"></i> Lnkspire@example.com</p>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p class="ppp">&copy; 2025Lnkspireghts Reserved.</p>
+  </div>
+</footer>
+
+ <script src="./Js/sample-3.js"></script>
+</body>
+</html>

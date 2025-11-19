@@ -1,0 +1,281 @@
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Article: Tech Trends 2025</title>
+  <link rel="stylesheet" href="./css/sample-9.css">
+ <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@300;400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+   
+
+    /* === Hero Section === */
+    .hero-section {
+      position: relative;
+      max-width: 100%;
+      height: 400px;
+      overflow: hidden;
+      opacity: 0;
+      transform: translateY(40px);
+      animation: fadeInUp 1.2s ease-out 0.3s forwards;
+    }
+
+    .hero-section img {
+      width: 100%;
+      height: 400px;
+      object-fit: cover;
+      position: absolute;
+      top: 0;
+      left: 0;
+      opacity: 0;
+      transition: opacity 1.5s ease-in-out;
+    }
+
+    .hero-section img.active {
+      opacity: 1;
+    }
+
+    .hero-content {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      color: #fff;
+      text-align: center;
+      background: rgba(0, 0, 0, 0.5);
+      padding: 20px 30px;
+      border-radius: 12px;
+    }
+
+    .hero-content h2 {
+      font-size: 32px;
+      margin: 0 0 10px;
+    }
+
+    .hero-content p {
+      font-size: 16px;
+      margin: 0;
+    }
+
+    /* === Article Section === */
+    .article-section {
+      max-width: 900px;
+      margin: 50px auto;
+      background: #fff;
+      padding: 40px;
+      border-radius: 12px;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+      opacity: 0;
+      transform: translateY(40px);
+      animation: fadeInUp 1.2s ease-out 0.5s forwards;
+    }
+
+    .article-section h2 {
+      color: #1b1b3a;
+      font-size: 24px;
+      text-align: center;
+    }
+
+    .article-section .subtitle {
+      text-align: center;
+      font-size: 1.1rem;
+      color: #555;
+      margin-bottom: 30px;
+    }
+
+    p {
+      text-align: justify;
+      margin-bottom: 20px;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #1b1b3a;
+      color: #fff;
+      padding: 12px 25px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: 500;
+      transition: background 0.3s, transform 0.3s;
+    }
+
+    .btn:hover {
+      background: #00bcd4;
+      transform: translateY(-2px);
+    }
+
+
+    /* === Animations === */
+    @keyframes fadeInDown {
+      from { opacity: 0; transform: translateY(-30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(40px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+
+     
+  
+    
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar">
+    <a href="index.html" class="logo">
+      <img src="./images/logo1.png" alt="Lnkspire Logo">
+    </a>
+
+    <button class="menu-toggle" id="menu-toggle">&#9776;</button>
+
+    <ul class="nav-links" id="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="service.html">Services</a></li>
+      <li><a href="project.html">Projects</a></li>
+
+      <!-- Resume Dropdown -->
+      <li class="dropdown">
+        <a href="#">Resume</a>
+        <ul class="dropdown-menu">
+          <li><a href="screenplays.html">Screen Play Book</a></li>
+          <li><a href="page-explorer.html">Page Explorer</a></li>
+          <li><a href="others.html">Others</a></li>
+          <li><a href="enquiry.html">Enquiry</a></li>
+          <li><a href="collaborate.html">Collaborate</a></li>
+           <li><a href="View-My-Work.html">View-My-Work</a></li>
+          <li><a href="Join-The-Community.html">Join-The-Community</a></li>
+        </ul>
+      </li>
+
+      <li><a href="testimony.html">Testimonials</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <img src="images/tech1.jpg" alt="AI Illustration" class="active">
+    <img src="images/tech2.jpg" alt="Future city">
+    <img src="images/tech3.jpg" alt="Digital network">
+    <div class="hero-content">
+      <h2>Article: Tech Trends 2025</h2>
+      <p>Analyzing emerging technologies shaping the next decade.</p>
+    </div>
+  </section>
+
+  <<!-- Article Section -->
+<section class="article-section">
+  <h2>Article: Tech Trends 2025</h2>
+  <p class="subtitle">Analyzing emerging technologies shaping the next decade.</p>
+
+  <p>As we step deeper into 2025, technology continues to evolve at an extraordinary pace. The intersection of artificial intelligence, biotechnology, and automation is transforming how we live, work, and connect. The digital landscape is not just advancing — it’s redefining what’s possible for businesses, communities, and individuals alike.</p>
+
+  <h3>Artificial Intelligence and Human-Centered Innovation</h3>
+  <p>Artificial Intelligence is at the core of this transformation. From predictive analytics in healthcare to personalized education, AI is creating solutions that feel almost intuitive. Creative AI tools now assist in writing, design, music, and art, allowing humans to collaborate with machines in entirely new ways. As AI systems learn faster and adapt to user behavior, the emphasis is shifting toward <strong>human-centered innovation</strong>, where technology augments creativity rather than replacing it.</p>
+
+  <h3>Blockchain Beyond Cryptocurrency</h3>
+  <p>While blockchain first gained popularity through cryptocurrencies, its applications in 2025 are far-reaching. Supply chain management, digital identity verification, secure voting systems, and decentralized finance (DeFi) are just the beginning. These systems provide enhanced transparency and accountability, addressing growing concerns over data privacy and cybersecurity. The decentralized future is not just technological — it is also cultural, empowering individuals and communities with greater control over their data.</p>
+
+  <h3>Automation and the Future of Work</h3>
+  <p>Automation is no longer confined to factories. Robotic process automation (RPA), autonomous vehicles, and AI-driven workflows are reshaping industries across the board. Businesses are leveraging automation to increase efficiency, reduce human error, and reallocate talent to strategic tasks. While this creates opportunities for innovation and growth, it also raises important questions about workforce adaptation, reskilling, and the balance between technology and human expertise.</p>
+
+  <h3>Biotechnology and Health Innovation</h3>
+  <p>Biotech advancements are revolutionizing healthcare in unprecedented ways. Gene editing, regenerative medicine, and AI-assisted diagnostics are making treatments more personalized and effective. Wearable health technologies and real-time monitoring devices empower individuals to take control of their wellness. By integrating biotechnology with digital platforms, we are entering an era of preventative, predictive, and precision healthcare.</p>
+
+  <h3>Green Technology and Sustainability</h3>
+  <p>As climate change becomes a global priority, technology is leading the charge toward sustainability. Renewable energy solutions, carbon-tracking software, smart grids, and sustainable product design demonstrate that innovation and responsibility can evolve hand in hand. Companies are increasingly using tech to optimize energy use, reduce waste, and create circular economies, proving that economic growth and environmental stewardship are not mutually exclusive.</p>
+
+  <h3>The Ethical Imperative</h3>
+  <p>The next decade promises a fusion of digital intelligence and human empathy — a world where technology empowers rather than replaces. However, as we adopt advanced AI, autonomous systems, and biotechnology, ethical considerations are paramount. Inclusivity, transparency, privacy, and accountability must remain at the heart of innovation to ensure that technology benefits all segments of society.</p>
+
+  <h3>Looking Ahead</h3>
+  <p>Tech trends in 2025 are more than tools and devices; they represent a paradigm shift in how we approach problem-solving, creativity, and societal progress. From smarter cities to AI-driven healthcare, from blockchain-enabled transparency to sustainable practices, the coming years promise a future where technology and humanity evolve together. The challenge lies not in what we can build, but in how responsibly and inclusively we choose to build it.</p>
+
+  <a href="index.html" class="btn">← Back to Home</a>
+</section>
+
+
+  <script>
+    // Hero image slider
+    const slides = document.querySelectorAll('.hero-section img');
+    let current = 0;
+
+    setInterval(() => {
+      slides[current].classList.remove('active');
+      current = (current + 1) % slides.length;
+      slides[current].classList.add('active');
+    }, 4000);
+  </script>
+
+
+
+
+
+
+
+
+
+<!-- Footer Section -->
+<footer class="footer">
+  <div class="footer-container">
+    <!-- Brand Info -->
+    <div class="footer-col">
+      <h2 class="footer-logo">Lnks<span>pire</span></h2>
+      <p>Professional writer delivering stories, articles, and content that inspire and engage readers worldwide.</p>
+      <div class="social-icons">
+        <a href="https://youtube.com" target="_blank" rel="noopener noreferrer"><i class="fab fa-youtube"></i></a>
+      <a href="https://www.facebook.com/" target="_blank"><i class="fab fa-facebook"></i></a>
+      <a href="https://www.instagram.com/" target="_blank"><i class="fab fa-instagram"></i></a>
+      <a href="https://www.tiktok.com/" target="_blank"><i class="fab fa-tiktok"></i></a>
+      <a href="https://wa.me/+2348034141117" target="_blank"><i class="fab fa-whatsapp"></i></a>
+      </div>
+    </div>
+
+    <!-- Quick Links -->
+    <div class="footer-col">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="service.html">Services</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- Services -->
+    <div class="footer-col">
+      <h3>Services</h3>
+      <ul>
+        <li><a href="#">Content Writing</a></li>
+        <li><a href="#">Copywriting</a></li>
+        <li><a href="#">Editing & Proofreading</a></li>
+        <li><a href="#">SEO Articles</a></li>
+        <li><a href="#">Storytelling</a></li>
+      </ul>
+    </div>
+
+    <!-- Contact Info -->
+    <div class="footer-col">
+      <h3>Contact Me</h3>
+      <p><i class="fas fa-map-marker-alt"></i> Lagos, Nigeria</p>
+      <p><i class="fas fa-phone-alt"></i> +234 901 234 5678</p>
+      <p><i class="fas fa-envelope"></i> Lnkspire@example.com</p>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p class="ppp">&copy; 2025Lnkspireghts Reserved.</p>
+  </div>
+</footer>
+
+ <script src="./Js/sample-9.js"></script>
+</body>
+</html>
+```

@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>King Melody — Writer Portfolio</title>
+  <meta name="description" content="King Melody — professional writer. Copywriting, storytelling, articles, editing. View services, portfolio, resume and contact." />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@300;400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+
+ 
+    
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar">
+    <a href="index.html" class="logo">
+      <img src="./images/logo1.png" alt="Lnkspire Logo">
+    </a>
+
+    <button class="menu-toggle" id="menu-toggle">&#9776;</button>
+
+    <ul class="nav-links" id="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="service.html">Services</a></li>
+      <li><a href="project.html">Projects</a></li>
+
+      <!-- Resume Dropdown -->
+      <li class="dropdown">
+        <a href="#">Resume</a>
+        <ul class="dropdown-menu">
+          <li><a href="screenplays.html">Screen Play Book</a></li>
+          <li><a href="page-explorer.html">Page Explorer</a></li>
+          <li><a href="others.html">Others</a></li>
+          <li><a href="enquiry.html">Enquiry</a></li>
+          <li><a href="collaborate.html">Collaborate</a></li>
+           <li><a href="View-My-Work.html">View-My-Work</a></li>
+          <li><a href="Join-The-Community.html">Join-The-Community</a></li>
+        </ul>
+      </li>
+
+      <li><a href="testimony.html">Testimonials</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </header>
+
+
+  
+
+  <!-- ===== JS ===== -->
+  <script>
+    // Mobile menu toggle
+    const menuToggle = document.getElementById('menu-toggle');
+    const navLinks = document.getElementById('nav-links');
+
+    menuToggle.addEventListener('click', () => {
+      navLinks.classList.toggle('show');
+    });
+
+    // Mobile dropdown toggle
+    const dropdowns = document.querySelectorAll('.dropdown');
+
+    dropdowns.forEach(drop => {
+      drop.addEventListener('click', (e) => {
+        if (window.innerWidth <= 900) {
+          e.preventDefault(); // prevent link navigation
+          drop.classList.toggle('open');
+        }
+      });
+    });
+  </script>
+
+
+
+
+
+
+
+
+
+<!-- HERO SECTION -->
+<section id="home" class="hero">
+  <!-- Slideshow Images -->
+  <div class="slideshow">
+    <img src="./images/writer1.jpg" alt="Writer workspace">
+    <img src="./images/writer2.jpg" alt="Writing journal">
+    <img src="./images/writer3.jpg" alt="Creative desk">
+  </div>
+
+  <!-- Hero Content -->
+  <div class="hero-content">
+    <h1>Hi, I'm <span class="accent">Lnkspire</span></h1>
+    <p class="tagline">Professional Writer | Storyteller | Copywriter</p>
+    <p class="description">I craft stories, web copy, and articles that connect, engage, and inspire readers.</p>
+    <div class="hero-buttons">
+      <a href="View-My-Work.html" class="btn primary">View My Work</a>
+      <a href="hire-Me.html" class="btn outline">Hire Me</a>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT / HERO-INFO SECTION -->
+<section class="hero-info container">
+  <div class="hero-grid">
+    <div class="hero-text">
+      <p class="eyebrow">Professional Writer • Storyteller • Copywriter</p>
+      <h2>Hi — I'm <span class="accent">Lnkspire</span>.</h2>
+      <p class="lead">I write clear, human stories and copy that engage readers and drive results. Articles, web copy, long-form storytelling, and editing.</p>
+
+      <div class="hero-cta">
+       <a class="btn primary" href="View-My-Work.html">View My Work</a>
+       <a class="btn outline" href="hire-Me.html">Hire Me</a>
+      </div>
+
+      <div class="hero-meta">
+        <span>Available for freelance & full-time</span> • <a href="mailto:kingmelody@example.com">Lnkspire@example.com</a>
+      </div>
+    </div>
+
+    <div class="hero-photo">
+      <img src="./images/profile-placeholder.jpg" alt="King Melody — portrait">
+    </div>
+  </div>
+</section>
+
+
+
+
+
+<!-- Footer Section -->
+<footer class="footer">
+  <div class="footer-container">
+    <!-- Brand Info -->
+    <div class="footer-col">
+      <h2 class="footer-logo">Lnks<span>pire</span></h2>
+      <p>Professional writer delivering stories, articles, and content that inspire and engage readers worldwide.</p>
+      <div class="social-icons">
+        <a href="https://youtube.com" target="_blank" rel="noopener noreferrer"><i class="fab fa-youtube"></i></a>
+      <a href="https://www.facebook.com/" target="_blank"><i class="fab fa-facebook"></i></a>
+      <a href="https://www.instagram.com/" target="_blank"><i class="fab fa-instagram"></i></a>
+      <a href="https://www.tiktok.com/" target="_blank"><i class="fab fa-tiktok"></i></a>
+      <a href="https://wa.me/+2348034141117" target="_blank"><i class="fab fa-whatsapp"></i></a>
+      </div>
+    </div>
+
+    <!-- Quick Links -->
+    <div class="footer-col">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="service.html">Services</a></li>
+        <li><a href="project.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- Services -->
+    <div class="footer-col">
+      <h3>Services</h3>
+      <ul>
+         <li><a href="#">Content Writing</a></li>
+        <li><a href="#">Copywriting</a></li>
+        <li><a href="#">Editing & Proofreading</a></li>
+        <li><a href="#">SEO Articles</a></li>
+        <li><a href="#">Storytelling</a></li>
+      </ul>
+    </div>
+
+    <!-- Contact Info -->
+    <div class="footer-col">
+      <h3>Contact Me</h3>
+      <p><i class="fas fa-map-marker-alt"></i> Lagos, Nigeria</p>
+      <p><i class="fas fa-phone-alt"></i> +234 901 234 5678</p>
+      <p><i class="fas fa-envelope"></i> Lnkspire@example.com</p>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2025Lnkspireghts Reserved.</p>
+  </div>
+</footer>
+
+ <script src="./Js/index.js"></script>
+</body>
+</html>

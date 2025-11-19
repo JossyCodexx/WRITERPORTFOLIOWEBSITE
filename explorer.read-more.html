@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Read More | Explorer Creative Drafts</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      color: #333;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+      background-color: #fff;
+    }
+
+    header {
+      background: #4a148c;
+      color: #fff;
+      padding: 15px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 1.8rem;
+      letter-spacing: 1px;
+    }
+
+    .read-section {
+      max-width: 900px;
+      margin: 50px auto;
+      padding: 0 20px;
+    }
+
+    .read-section img {
+      width: 100%;
+      height: 420px;
+      object-fit: cover;
+      border-radius: 8px;
+      margin-bottom: 25px;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+    }
+
+    .read-section h2 {
+      color: #4a148c;
+      margin-bottom: 10px;
+      font-size: 1.6rem;
+    }
+
+    .read-section p {
+      margin-bottom: 16px;
+      font-size: 1rem;
+      color: #444;
+    }
+
+    .btn-back {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 10px 18px;
+      background-color: #4a148c;
+      color: #fff;
+      border-radius: 6px;
+      text-decoration: none;
+      transition: background 0.3s ease;
+    }
+
+    .btn-back:hover {
+      background-color: #300b60;
+    }
+
+    footer {
+      background: #f8f8f8;
+      text-align: center;
+      padding: 20px 0;
+      margin-top: 50px;
+      border-top: 1px solid rgba(0,0,0,0.05);
+    }
+
+    footer p {
+      color: #777;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Explorer Creative Drafts</h1>
+  </header>
+
+  <section class="read-section">
+    <img id="draftImage" src="./images/explore1.jpg" alt="Draft Cover">
+    <h2 id="draftTitle">Crimson Horizon</h2>
+    <p id="draftDescription">
+      “Crimson Horizon” is a breathtaking intergalactic story of courage and redemption.  
+      Captain Lyra leads her crew into an uncharted nebula where time folds upon itself, revealing echoes of loss and hope.  
+      Each moment tests their humanity in the face of infinite unknowns.
+    </p>
+    <p>
+      As light bends and memories collide, the journey beyond the horizon becomes more than survival — it becomes destiny.
+    </p>
+
+    <a href="index.html#explorer" class="btn-back">← Back to Explorer</a>
+  </section>
+
+  <footer>
+    <p>© 2025 Lnkspire | Explorer Creative Drafts</p>
+  </footer>
+<script>
+  const params = new URLSearchParams(window.location.search);
+  const id = parseInt(params.get("id"));
+
+  const drafts = [
+    { title: "Crimson Horizon", image: "explore1.jpg", text: "A breathtaking intergalactic story..." },
+    { title: "Fallen City", image: "explore2.jpg", text: "In a dystopian future, hope flickers..." },
+    { title: "Shadow Letters", image: "explore3.jpg", text: "An archivist finds letters..." },
+    { title: "Infinite Dream", image: "explore4.jpg", text: "Reality bends when a dreamer..." },
+    { title: "The Forgotten Path", image: "explore5.jpg", text: "Haunted by childhood memories..." },
+    { title: "Whispering Skies", image: "explore6.jpg", text: "While flying through a mysterious storm..." },
+    { title: "Neon Mirage", image: "explore7.jpg", text: "In a neon-lit city where reality is coded..." },
+    { title: "Echoes of Tomorrow", image: "explore8.jpg", text: "A scientist receives encrypted transmissions..." },
+    { title: "Wings of Dust", image: "explore9.jpg", text: "In a crumbling empire, a rebel finds love..." },
+    { title: "Serenade of Stars", image: "explore10.jpg", text: "A blind musician composes symphonies..." }
+  ];
+
+  console.log("Loaded ID:", id);
+
+  if (id && drafts[id - 1]) {
+    const draft = drafts[id - 1];
+    document.getElementById("draftTitle").textContent = draft.title;
+    document.getElementById("draftImage").src = `./images/${draft.image}`;
+    document.getElementById("draftDescription").textContent = draft.text;
+  } else {
+    document.getElementById("draftTitle").textContent = "Draft Not Found";
+    document.getElementById("draftImage").src = "./images/explore1.jpg";
+    document.getElementById("draftDescription").textContent = "The requested draft could not be found.";
+  }
+</script>
+
+</body>
+</html>
